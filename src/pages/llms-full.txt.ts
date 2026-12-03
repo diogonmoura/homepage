@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { home, now, work, chapters, builds, projects, statusLabel, notebook, months, entryType, about, LINKEDIN, routes } from '../data/site';
+import { home, now, work, roles, builds, projects, statusLabel, notebook, months, entryType, about, LINKEDIN, routes } from '../data/site';
 
 // Full plain text version of the site for language models.
 // Generated from src/data/site.ts at build time, so it never drifts from the pages.
@@ -16,13 +16,8 @@ export const GET: APIRoute = () => {
   o.push('');
 
   o.push(`## Work (${site}${routes.work.en})`, '', w.h1, '', w.lede, '');
-  for (const s of w.stats) o.push(`- ${s.b} ${s.s}`);
+  for (const r of roles) o.push(`- ${r.org} (${r.when.en}): ${r.en}`);
   o.push('');
-  for (const c of chapters) {
-    o.push(`### ${c.en.h} (${c.en.w})`, '');
-    for (const it of c.items) o.push(`- ${it.when.en}: ${it.en[0]}. ${it.en[1]}`);
-    o.push('');
-  }
 
   o.push(`## Builds (${site}${routes.builds.en})`, '', builds.en.h1, '', builds.en.lede, '');
   for (const p of projects) o.push(`- ${p.en[0]} (${statusLabel[p.status as keyof typeof statusLabel].en}, built with ${p.tech}): ${p.en[1]}`);

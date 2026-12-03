@@ -1,12 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
 import Close from '../components/Close.astro';
-import { work, lanes, chapters, type Lang } from '../data/site';
+import { work, lanes, roles, type Lang } from '../data/site';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = work[lang];
 const outcomes: Record<number, string> = {};
-for (const c of chapters) for (const it of c.items) if (!outcomes[it.year]) outcomes[it.year] = it[lang][0] + '. ' + it[lang][1];
+// Card text for each year: the most recent role that covers it.
+for (let y = 2009; y <= 2026; y++) { const r = roles.find((x) => x.from <= y && y <= x.to); if (r) outcomes[y] = r[lang]; }
 const data = {
   lanes: [
     { n: t.lanes.edu, s: lanes.edu.map((x) => [x.from, x.to, x[lang]]) },
@@ -34,18 +35,14 @@ const data = {
       </div>
     </div>
   </section>
-  <div class="band"><div class="wrap stats">
-    {t.stats.map((s) => <div><b>{s.b}</b><span>{s.s}</span></div>)}
-  </div></div>
   <section class="sec band">
     <div class="wrap">
-      <h2>{t.chaptersTitle}</h2>
-      {chapters.map((c) => (
-        <div class="chap" data-animate>
-          <div><h3>{c[lang].h}</h3><div class="when">{c[lang].w}</div></div>
-          <ul>{c.items.map((it) => <li><b>{it[lang][0]}</b><time>{it.when[lang]}</time><span>{it[lang][1]}</span></li>)}</ul>
-        </div>
-      ))}
+      <h2>{t.rolesTitle}</h2>
+      <div class="list roles">
+        {roles.map((r, i) => (
+          <div class="it" data-animate data-animate-delay={String(i * 60)}><b>{r.org}</b><span>{r.when[lang]}</span><p>{r[lang]}</p></div>
+        ))}
+      </div>
     </div>
   </section>
   <Close lang={lang} text={t.close} />

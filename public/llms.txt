@@ -1,35 +1,20 @@
 # Diogo N. Moura
 
-> Head of Corporate Strategy & Growth at Mercedes-Benz.io, based in Porto, Portugal. Engineer by training. Turns messy problems and ideas into decisions, and in his spare time builds tools, mostly with AI. Twelve years across consulting (Accenture, EY) and corporate leadership.
+> Head of Corporate Strategy & Growth at Mercedes-Benz.io, based in Porto, Portugal. Engineer by training. Turns messy problems and ideas into decisions, and in his spare time builds tools, mostly with AI. Twelve years between engineering, consulting (Accenture, EY) and corporate strategy.
 
 ## Now (December 2026)
 
-- Working on: AI adoption at Mercedes-Benz.io, turning AI pilots into everyday tools, and shaping new business models now that AI compresses the effort it takes to produce work.
+- Working on: AI adoption at Mercedes-Benz.io, turning AI pilots into everyday tools.
 - Building: a homelab with a personal AI agent.
 - Learning: how strong product teams work (discovery, the four risks, outcomes over features).
 - Reading: Inspired, by Marty Cagan.
 
-## Selected outcomes
+## Work
 
-Corporate leadership, 2021 to now:
-- Wrote the first draft of the internal AI strategy and leads its adoption across corporate functions (2026).
-- Took over a Data Warehouse programme that had gone off track and got it into production (2025 to now).
-- Assessed expansion into Eastern Europe and Latin America for the board.
-- Completed the McKinsey Forward Program (2024).
-- Cut annual costs with external partners by 55% without breaking the operation (2023).
-- Took over the staffing pipeline and Global Staffing, the senior leaders' forum for allocating people (2022 to now).
-- Set up a second office in Portugal; the local team grew from 4 to more than 50 in the first year (2021).
-
-Consulting, 2015 to 2021:
-- Wrote a 10 year technology and innovation roadmap for a major electricity utility (2020).
-- Part of the change management team for a digital programme reaching more than 3,000 employees of an energy company (2019).
-- Part of the founding team of EY's Energy practice, across Portugal, Angola and Mozambique (2018 to 2021).
-- Part of the PMO for a large software roll-out at a PSI20 company, 15+ projects at once (2017 to 2018).
-- Rolled out Workday HR across 25+ countries, with teams in 8 Asia Pacific countries (2016).
-- Started in consulting on an SAP HCM project for an energy company (2015).
-
-Engineering:
-- Building automation engineer at Sistavac (2014 to 2015).
+- Mercedes-Benz.io (2021 to now): Head of Corporate Strategy & Growth. Strategy, AI adoption and operations.
+- EY (2017 to 2021): consulting in the energy sector, in Portugal, Angola and Mozambique.
+- Accenture (2015 to 2017): consulting on HR technology projects, in Lisbon and Singapore.
+- Sistavac (2014 to 2015): building automation engineer.
 
 ## Builds
 
