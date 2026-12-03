@@ -1,6 +1,6 @@
 # Diogo N. Moura
 
-> Head of Corporate Strategy & Growth at Mercedes-Benz.io, based in Porto, Portugal. Engineer by training. Turns messy problems into decisions, and in his spare time builds tools, mostly with AI. Twelve years across consulting (Accenture, EY) and corporate leadership.
+> Head of Corporate Strategy & Growth at Mercedes-Benz.io, based in Porto, Portugal. Engineer by training. Turns messy problems and ideas into decisions, and in his spare time builds tools, mostly with AI. Twelve years across consulting (Accenture, EY) and corporate leadership.
 
 ## Now (December 2026)
 
@@ -12,20 +12,28 @@
 ## Selected outcomes
 
 Corporate leadership, 2021 to now:
-- Designed an internal AI strategy: operating model, governance framework and adoption roadmap (2026).
-- Recovered a critical data warehouse programme that had gone off track and shipped it to production (2025 to now).
-- Built a workforce plan for international scaling (2024 to now).
-- Drove a cost transformation that delivered 55% in annual savings (2023).
-- Stood up an office from zero, +20% headcount in year one (2021).
+- Wrote the first draft of the internal AI strategy and leads its adoption across corporate functions (2026).
+- Took over a Data Warehouse programme that had gone off track and got it into production (2025 to now).
+- Assessed expansion into Eastern Europe and Latin America for the board.
+- Completed the McKinsey Forward Program (2024).
+- Cut annual costs with external partners by 55% without breaking the operation (2023).
+- Took over the staffing pipeline and Global Staffing, the senior leaders' forum for allocating people (2022 to now).
+- Set up a second office in Portugal; the local team grew from 4 to more than 50 in the first year (2021).
 
 Consulting, 2015 to 2021:
-- Architected a 10 year technology and innovation roadmap for a major utility (2020).
-- Led a PMO for a large software implementation, 15+ concurrent initiatives (2018).
-- Led human capital transformation across 25+ countries (2017).
+- Wrote a 10 year technology and innovation roadmap for a major electricity utility (2020).
+- Part of the change management team for a digital programme reaching more than 3,000 employees of an energy company (2019).
+- Part of the founding team of EY's Energy practice, across Portugal, Angola and Mozambique (2018 to 2021).
+- Part of the PMO for a large software roll-out at a PSI20 company, 15+ projects at once (2017 to 2018).
+- Rolled out Workday HR across 25+ countries, with teams in 8 Asia Pacific countries (2016).
+- Started in consulting on an SAP HCM project for an energy company (2015).
+
+Engineering:
+- Building automation engineer at Sistavac (2014 to 2015).
 
 ## Builds
 
-Homelab and personal agent, Skill Flow (map of AI agent skills across a software lifecycle), a studio coaching tracker, a house search tracker, a meal planner (paused) and a geo scanner that checked whether AI answer engines recommend a brand (finished).
+Homelab and personal agent, Skill Flow (map of AI agent skills across a software lifecycle), a studio coaching tracker, a house search tracker, a meal planner and a geo scanner that checked whether AI answer engines recommend a brand (finished).
 
 ## Background
 

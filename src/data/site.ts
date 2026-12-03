@@ -45,8 +45,8 @@ export const ui = {
 
 export const meta = {
   home: {
-    en: { title: 'Diogo N. Moura', description: 'Head of Corporate Strategy & Growth at Mercedes-Benz.io. Engineer by training, based in Porto. I turn messy problems into decisions, and at night into tools.' },
-    pt: { title: 'Diogo N. Moura', description: 'Head of Corporate Strategy & Growth na Mercedes-Benz.io. Engenheiro de formação, no Porto. Transformo problemas confusos em decisões e, à noite, em ferramentas.' },
+    en: { title: 'Diogo N. Moura', description: 'Head of Corporate Strategy & Growth at Mercedes-Benz.io. Engineer by training, based in Porto. I turn messy problems and ideas into decisions, and at night into tools.' },
+    pt: { title: 'Diogo N. Moura', description: 'Head of Corporate Strategy & Growth na Mercedes-Benz.io. Engenheiro de formação, no Porto. Transformo problemas e ideias confusas em decisões e, à noite, em ferramentas.' },
   },
   work: {
     en: { title: 'Work · Diogo N. Moura', description: 'Twelve years across consulting and corporate leadership: AI strategy, programme recovery, cost transformation and scaling.' },
@@ -134,7 +134,7 @@ export const work = {
     studying: 'Studying engineering in Porto.',
     stats: [
       { b: '55%', s: 'cut in annual costs' },
-      { b: '+20%', s: 'local headcount in year one of a second Portugal office' },
+      { b: '4 → 50+', s: 'people in year one of a second Portugal office' },
       { b: '3,000+', s: 'employees reached by change programmes' },
       { b: '25+', s: 'countries in a technology roll-out' },
     ],
@@ -152,7 +152,7 @@ export const work = {
     studying: 'A estudar engenharia no Porto.',
     stats: [
       { b: '55%', s: 'de redução nos custos anuais' },
-      { b: '+20%', s: 'de equipa local no primeiro ano de um segundo escritório em Portugal' },
+      { b: '4 → 50+', s: 'pessoas no primeiro ano de um segundo escritório em Portugal' },
       { b: '3.000+', s: 'colaboradores abrangidos por programas de mudança' },
       { b: '25+', s: 'países na implementação de tecnologia' },
     ],
@@ -197,7 +197,7 @@ export const chapters = [
     items: [
       { year: 2020, when: { en: '2020', pt: '2020' }, en: ['Wrote a 10 year technology and innovation roadmap for a major electricity utility', "Presented to the management board and the C-level. It set the utility's long term investment priorities."], pt: ['Escrevi um roadmap de tecnologia e inovação a 10 anos para uma grande elétrica', 'Apresentado à administração e ao C-level. Definiu as prioridades de investimento da empresa a longo prazo.'] },
       { year: 2019, when: { en: '2019', pt: '2019' }, en: ["Part of the team that ran change management for a digital programme reaching every employee of an energy company", "More than 3,000 people. Training, communication and the patient work of getting new habits to stick."], pt: ["Fiz parte da equipa de gestão da mudança de um programa digital que chegou a todos os colaboradores de uma empresa de energia", "Mais de 3.000 pessoas. Formação, comunicação e o trabalho paciente de fazer os novos hábitos pegarem."] },
-      { year: 2018, when: { en: '2018 to 2021', pt: '2018 a 2021' }, en: ["Part of the founding team of EY's Electricity Sector practice", 'Ran client projects and business development in Portugal, Angola and Mozambique.'], pt: ['Fiz parte da equipa que fundou a área de Eletricidade da EY', 'Geri projetos e desenvolvimento de negócio em Portugal, Angola e Moçambique.'] },
+      { year: 2018, when: { en: '2018 to 2021', pt: '2018 a 2021' }, en: ["Part of the founding team of EY's Energy practice", 'Ran client projects and business development in Portugal, Angola and Mozambique.'], pt: ['Fiz parte da equipa que fundou a área de Energia da EY', 'Geri projetos e desenvolvimento de negócio em Portugal, Angola e Moçambique.'] },
       { year: 2017, when: { en: '2017 to 2018', pt: '2017 a 2018' }, en: ['Part of the PMO for a large software roll-out at a PSI20 company', "15+ projects at once, alongside the client's IT Director. Mostly cadence, dependencies and resolving conflicts."], pt: ['Fiz parte do PMO de uma grande implementação de software numa empresa do PSI20', 'Mais de 15 projetos em simultâneo, lado a lado com o Diretor de IT do cliente. Sobretudo ritmo, dependências e resolução de conflitos.'] },
       { year: 2016, when: { en: '2016', pt: '2016' }, en: ['Rolled out Workday HR across 25+ countries', "Led teams in 8 Asia Pacific countries, based in Lisbon and Singapore. That's where I learned international roll-outs are won in the details, and that they rarely plan for the culture clash between countries."], pt: ['Fiz o rollout de Workday em mais de 25 países', 'Com equipas em 8 países da Ásia-Pacífico, entre Lisboa e Singapura. Foi aí que aprendi que os roll-outs internacionais se ganham nos detalhes, e que quase nunca contam com o choque cultural entre países.'] },
       { year: 2015, when: { en: '2015', pt: '2015' }, en: ['Started in consulting on an SAP HCM project for an energy company', 'Mostly learning how large programmes run, from the inside.'], pt: ['Comecei em consultoria num projeto de SAP HCM para uma empresa de energia', 'Sobretudo a aprender, por dentro, como funcionam os grandes programas.'] },
