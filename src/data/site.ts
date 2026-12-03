@@ -134,7 +134,7 @@ export const work = {
     studying: 'Studying engineering in Porto.',
     stats: [
       { b: '55%', s: 'cut in annual costs' },
-      { b: '+20%', s: 'local headcount in year one of the Portugal office' },
+      { b: '+20%', s: 'local headcount in year one of a second Portugal office' },
       { b: '3,000+', s: 'employees affected by change programmes at EY' },
       { b: '25+', s: 'countries in the Workday roll-out at Accenture' },
     ],
@@ -152,7 +152,7 @@ export const work = {
     studying: 'A estudar engenharia no Porto.',
     stats: [
       { b: '55%', s: 'de redução nos custos anuais' },
-      { b: '+20%', s: 'de equipa local no primeiro ano do escritório em Portugal' },
+      { b: '+20%', s: 'de equipa local no primeiro ano de um segundo escritório em Portugal' },
       { b: '3.000+', s: 'colaboradores abrangidos por programas de mudança na EY' },
       { b: '25+', s: 'países na implementação de Workday na Accenture' },
     ],
@@ -188,7 +188,7 @@ export const chapters = [
       { year: 2024, when: { en: '2024', pt: '2024' }, en: ["Completed the McKinsey Forward Program", "A structured programme on problem solving, communication and leading through change, done alongside the day job. It gave names and tools to things I had been doing by instinct."], pt: ["Fiz o McKinsey Forward Program", "Um programa estruturado sobre resolução de problemas, comunicação e liderar em mudança, feito em paralelo com o trabalho. Deu nomes e ferramentas a coisas que eu já fazia por instinto."] },
       { year: 2023, when: { en: '2023', pt: '2023' }, en: ['Cut annual costs with external partners by 55% without breaking the operation', 'Renegotiated partnerships, used the resources we had better, and resized the organisation where it had grown out of shape.'], pt: ['Reduzi os custos anuais com parceiros externos em 55% sem partir a operação', 'Renegociei parcerias, aproveitámos melhor os recursos que já tínhamos e ajustámos a organização onde tinha crescido torta.'] },
       { year: 2022, when: { en: '2022 to now', pt: '2022 até hoje' }, en: ["Took over the staffing pipeline and Global Staffing, the senior leaders' forum for people demand", 'In a time and materials business, the right people in the right place is most of the job. The forum forecasts demand and capacity and solves the hardest cases.'], pt: ['Assumi o pipeline de staffing e o Global Staffing, o fórum de líderes seniores para a procura de pessoas', 'Num negócio de time and materials, ter as pessoas certas no sítio certo é quase tudo. O fórum prevê procura e capacidade e resolve os casos mais difíceis.'] },
-      { year: 2021, when: { en: '2021', pt: '2021' }, en: ['Set up the Portugal office and the workforce plan behind it', "Local headcount grew 20% in year one. From the board's approval through hiring, governance and the first year of running it."], pt: ['Montei o escritório em Portugal e o plano de pessoas por trás dele', 'A equipa local cresceu 20% no primeiro ano. Da aprovação do board às contratações, à governance e ao primeiro ano de funcionamento.'] },
+      { year: 2021, when: { en: '2021', pt: '2021' }, en: ['Set up a second office in Portugal and the workforce plan behind it', "Local headcount grew 20% in year one. From the board's approval through hiring, governance and the first year of running it."], pt: ['Montei um segundo escritório em Portugal e o plano de pessoas por trás dele', 'A equipa local cresceu 20% no primeiro ano. Da aprovação do board às contratações, à governance e ao primeiro ano de funcionamento.'] },
     ],
   },
   {
