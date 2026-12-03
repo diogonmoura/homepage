@@ -10,7 +10,7 @@ Astro 5, static output. Plain CSS (`src/styles/global.css`), Geist fonts self ho
 
 All copy, in both languages, lives in `src/data/site.ts`:
 
-- `now`: the Now panel on the home page (update monthly, and the `updated` date in `home`)
+- `now`: the Now panel on the home page (update when something changes, together with the `updated` date in `home`)
 - `chapters`, `lanes`: Work page and its year scrubber
 - `projects`: Builds page; the first four also show on the home page
 - `months`: Notebook entries

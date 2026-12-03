@@ -57,8 +57,8 @@ export const meta = {
     pt: { title: 'Construo · Diogo N. Moura', description: 'Pequenas ferramentas que construo à noite, quase sempre com IA, para perceber como as coisas funcionam.' },
   },
   notebook: {
-    en: { title: 'Notebook · Diogo N. Moura', description: 'What I am learning and reading, one month at a time.' },
-    pt: { title: 'Caderno · Diogo N. Moura', description: 'O que estou a aprender e a ler, um mês de cada vez.' },
+    en: { title: 'Notebook · Diogo N. Moura', description: 'Notes on what I am learning and reading.' },
+    pt: { title: 'Caderno · Diogo N. Moura', description: 'Notas sobre o que estou a aprender e a ler.' },
   },
   about: {
     en: { title: 'About · Diogo N. Moura', description: 'Engineer from Porto who ended up in strategy.' },
@@ -84,7 +84,7 @@ export const home = {
     doors: [
       { key: 'work', title: 'What I did', text: 'Twelve years of strategy, consulting and operations' },
       { key: 'builds', title: 'What I build', text: 'Tools I make to learn how things work' },
-      { key: 'notebook', title: 'What I learn', text: 'A monthly notebook of what I read and study' },
+      { key: 'notebook', title: 'What I learn', text: 'Notes on what I read and study' },
     ],
     recent: 'Recently built',
     allBuilds: 'All builds',
@@ -99,7 +99,7 @@ export const home = {
     doors: [
       { key: 'work', title: 'O que fiz', text: 'Doze anos de estratégia, consultoria e operações' },
       { key: 'builds', title: 'O que construo', text: 'Ferramentas que faço para perceber como as coisas funcionam' },
-      { key: 'notebook', title: 'O que aprendo', text: 'Um caderno mensal do que leio e estudo' },
+      { key: 'notebook', title: 'O que aprendo', text: 'Notas sobre o que leio e estudo' },
     ],
     recent: 'Construído recentemente',
     allBuilds: 'Ver tudo',
@@ -112,13 +112,13 @@ export const now = {
     { k: 'Working on', v: 'AI adoption at Mercedes-Benz.io', d: 'Turning AI pilots into everyday tools, and shaping new business models now that AI compresses the effort it takes to produce work.' },
     { k: 'Building', v: 'Homelab and personal agent', d: 'My own assistant, running on a small server at home.' },
     { k: 'Learning', v: 'How strong product teams work', d: 'Discovery, the four risks, outcomes over features.' },
-    { k: 'Reading', v: 'Inspired, by Marty Cagan', d: 'Notes go to the notebook at the end of the month.' },
+    { k: 'Reading', v: 'Inspired, by Marty Cagan', d: 'A classic on how good product teams work.' },
   ],
   pt: [
     { k: 'A trabalhar em', v: 'Adoção de IA na Mercedes-Benz.io', d: 'Transformar pilotos de IA em ferramentas do dia a dia, e desenhar novos modelos de negócio agora que a IA comprime o esforço de produzir.' },
     { k: 'A construir', v: 'Homelab e agente pessoal', d: 'O meu próprio assistente, a correr num pequeno servidor em casa.' },
     { k: 'A aprender', v: 'Como trabalham as boas equipas de produto', d: 'Discovery, os quatro riscos, resultados em vez de features.' },
-    { k: 'A ler', v: 'Inspired, de Marty Cagan', d: 'As notas vão para o caderno no fim do mês.' },
+    { k: 'A ler', v: 'Inspired, de Marty Cagan', d: 'Um clássico sobre como trabalham as boas equipas de produto.' },
   ],
 };
 
@@ -256,8 +256,8 @@ export const projects = [
 ];
 
 export const notebook = {
-  en: { h1: 'Notebook', lede: 'What I am learning and reading, one month at a time. Short notes, not essays.' },
-  pt: { h1: 'Caderno', lede: 'O que estou a aprender e a ler, um mês de cada vez. Notas curtas, não ensaios.' },
+  en: { h1: 'Notebook', lede: 'What I am learning and reading, when there is something worth writing down. Short notes, not essays.' },
+  pt: { h1: 'Caderno', lede: 'O que estou a aprender e a ler, quando há alguma coisa que valha a pena registar. Notas curtas, não ensaios.' },
 };
 
 export const entryType = { learning: { en: 'Learning', pt: 'A aprender' }, reading: { en: 'Reading', pt: 'A ler' } };
