@@ -287,7 +287,7 @@ export const about = {
     ],
     photo: 'Diogo N. Moura, smiling, in a light overshirt in front of a wooden wall',
     cols: [
-      { h: 'How I think', l: ['Useful AI changes a decision, cuts cost or fits an existing workflow.', 'A decision beats a 60 slide deck.', 'The boring details decide whether a rollout lands.'] },
+      { h: 'How I think', l: ['Useful AI changes a decision, cuts cost or fits an existing workflow.', 'A decision beats a 60 slide deck.', 'The boring details decide whether a rollout lands.', 'I connect ideas quickly; the systems I build help me finish them.'] },
       { h: 'Education', l: ['Integrated Master, Mechanical Engineering, FEUP', 'Post graduation, Applied Management, NOVA SBE, with distinction', 'Executive Presence and Influence, INSEAD', 'McKinsey Forward Program', 'Claude certifications (Anthropic), Certified SAFe Agilist'] },
       { h: 'Languages', l: ['Portuguese, native', 'English, full proficiency', 'Spanish, basic'] },
     ],
@@ -302,7 +302,7 @@ export const about = {
     ],
     photo: 'Diogo N. Moura, a sorrir, de sobrecamisa clara em frente a uma parede de madeira',
     cols: [
-      { h: 'Como penso', l: ['IA útil muda uma decisão, reduz custos ou encaixa num processo que já existe.', 'Uma decisão vale mais do que um deck de 60 slides.', 'São os detalhes aborrecidos que decidem se uma implementação resulta.'] },
+      { h: 'Como penso', l: ['IA útil muda uma decisão, reduz custos ou encaixa num processo que já existe.', 'Uma decisão vale mais do que um deck de 60 slides.', 'São os detalhes aborrecidos que decidem se uma implementação resulta.', 'Ligo ideias depressa; os sistemas que construo ajudam-me a acabá-las.'] },
       { h: 'Formação', l: ['Mestrado Integrado em Engenharia Mecânica, FEUP', 'Pós-graduação em Gestão Aplicada, NOVA SBE, com distinção', 'Executive Presence and Influence, INSEAD', 'McKinsey Forward Program', 'Certificações Claude (Anthropic), SAFe Agilist'] },
       { h: 'Línguas', l: ['Português, nativo', 'Inglês, fluente', 'Espanhol, básico'] },
     ],
