@@ -209,7 +209,7 @@ export const chapters = [
 export const builds = {
   en: {
     h1: 'Things I build to understand how they work.',
-    lede: 'Small tools, mostly with AI, built in the evenings. Some I use every day, some are paused.',
+    lede: 'Small tools, mostly with AI, built in the evenings. Most I use every day. A few are finished.',
     hint: 'Type or use the arrow keys to explore.',
     placeholder: 'Search by name, problem or tech',
     all: 'All',
@@ -220,7 +220,7 @@ export const builds = {
   },
   pt: {
     h1: 'Coisas que construo para perceber como funcionam.',
-    lede: 'Pequenas ferramentas, quase sempre com IA, feitas à noite. Algumas uso todos os dias, outras estão em pausa.',
+    lede: 'Pequenas ferramentas, quase sempre com IA, feitas à noite. A maioria uso todos os dias. Algumas já terminaram.',
     hint: 'Escreve ou usa as setas para explorar.',
     placeholder: 'Procura por nome, problema ou tecnologia',
     all: 'Tudo',
@@ -249,7 +249,7 @@ export const projects = [
   { status: 'active', tech: 'Python, HTML', tags: ['ai', 'data'], en: ['Skill Flow', 'Maps AI agent skills across a software lifecycle, refreshed daily.'], pt: ['Skill Flow', 'Mapeia skills de agentes de IA ao longo do ciclo de vida do software, atualizado todos os dias.'] },
   { status: 'active', tech: 'Supabase, Vercel', tags: ['web', 'data'], en: ['Studio coach', 'Progress tracking for a personal training studio.'], pt: ['Studio coach', 'Acompanhamento de progresso para um estúdio de treino personalizado.'] },
   { status: 'active', tech: 'Postgres, Vercel', tags: ['web', 'data'], en: ['House search tracker', 'A shared board to compare houses and decide together.'], pt: ['Tracker de procura de casa', 'Um quadro partilhado para comparar casas e decidir em conjunto.'] },
-  { status: 'paused', tech: 'Web app', tags: ['web'], en: ['Meal planner', 'Plans the week of meals and the shopping list for a family.'], pt: ['Planeador de refeições', 'Planeia as refeições da semana e a lista de compras de uma família.'] },
+  { status: 'active', tech: 'Lovable', tags: ['web'], en: ['Meal planner', 'Plans the week of meals and the shopping list for a family.'], pt: ['Planeador de refeições', 'Planeia as refeições da semana e a lista de compras de uma família.'] },
   { status: 'finished', tech: 'FastAPI, Next.js', tags: ['ai', 'web'], en: ['Geo scanner', 'Checked whether AI answer engines recommend a given brand.'], pt: ['Geo scanner', 'Verificava se os motores de resposta de IA recomendam uma marca.'] },
 ];
 

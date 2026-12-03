@@ -5,7 +5,7 @@ import { builds, projects, statusLabel, tagLabel, home, type Lang } from '../dat
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = builds[lang];
-const filters = [['all', t.all], ...Object.entries(tagLabel).map(([k, v]) => [k, v[lang]]), ...Object.entries(statusLabel).filter(([k]) => k !== 'active').map(([k, v]) => [k, v[lang]])];
+const filters = [['all', t.all], ...Object.entries(tagLabel).map(([k, v]) => [k, v[lang]]), ...Object.entries(statusLabel).filter(([k]) => k !== 'active' && projects.some((p) => p.status === k)).map(([k, v]) => [k, v[lang]])];
 ---
 <Base lang={lang} page="builds">
   <section class="hero band">
