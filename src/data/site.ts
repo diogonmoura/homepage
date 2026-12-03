@@ -248,15 +248,18 @@ export const tagLabel = {
   web: { en: 'Web', pt: 'Web' },
   data: { en: 'Data', pt: 'Dados' },
   infra: { en: 'Infra', pt: 'Infra' },
+  mobile: { en: 'Mobile', pt: 'Mobile' },
 };
 
 // Order matters: first four appear in "Recently built" on the home page.
 export const projects = [
   { status: 'active', tech: 'Self hosted, Claude', tags: ['ai', 'infra'], en: ['Homelab and personal agent', 'A small server at home running my own assistant and automations.'], pt: ['Homelab e agente pessoal', 'Um pequeno servidor em casa com o meu próprio assistente e automações.'] },
   { status: 'active', tech: 'Python, HTML', tags: ['ai', 'data'], en: ['Skill Flow', 'Maps AI agent skills across a software lifecycle, refreshed daily.'], pt: ['Skill Flow', 'Mapeia skills de agentes de IA ao longo do ciclo de vida do software, atualizado todos os dias.'] },
+  { status: 'active', tech: 'Flutter, REST API', tags: ['mobile', 'data'], en: ['allfi', 'A finance app for couples: personal and shared expenses, bill splitting and monthly reports.'], pt: ['allfi', 'Uma app de finanças para casais: despesas pessoais e partilhadas, divisão de contas e relatórios mensais.'] },
   { status: 'active', tech: 'Supabase, Vercel', tags: ['web', 'data'], en: ['Studio coach', 'Progress tracking for a personal training studio.'], pt: ['Studio coach', 'Acompanhamento de progresso para um estúdio de treino personalizado.'] },
   { status: 'active', tech: 'Postgres, Vercel', tags: ['web', 'data'], en: ['House search tracker', 'A shared board to compare houses and decide together.'], pt: ['Tracker de procura de casa', 'Um quadro partilhado para comparar casas e decidir em conjunto.'] },
   { status: 'active', tech: 'Neon, Vercel', tags: ['web', 'data'], en: ['Meal planner', 'Plans the week of meals and the shopping list for a family.'], pt: ['Planeador de refeições', 'Planeia as refeições da semana e a lista de compras de uma família.'] },
+  { status: 'active', tech: 'Playwright, TypeScript', tags: ['web'], en: ['Grocery agent', 'Turns the shopping list on my phone into a filled supermarket cart, ready for me to review. It never checks out on its own.'], pt: ['Agente de compras', 'Transforma a lista de compras do telemóvel num carrinho de supermercado preenchido, pronto para eu rever. Nunca finaliza a compra sozinho.'] },
   { status: 'finished', tech: 'FastAPI, Next.js', tags: ['ai', 'web'], en: ['Geo scanner', 'Checked whether AI answer engines recommend a given brand.'], pt: ['Geo scanner', 'Verificava se os motores de resposta de IA recomendam uma marca.'] },
 ];
 
