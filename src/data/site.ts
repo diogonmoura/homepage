@@ -170,6 +170,7 @@ export const lanes = {
     { from: 2024, to: 2024.9, en: 'McKinsey Forward Program', pt: 'McKinsey Forward Program' },
   ],
   work: [
+    { from: 2014.9, to: 2015.7, en: 'Sistavac', pt: 'Sistavac' },
     { from: 2015, to: 2017, en: 'Accenture', pt: 'Accenture' },
     { from: 2017, to: 2021, en: 'EY', pt: 'EY' },
     { from: 2021, to: 2026.99, en: 'Mercedes-Benz.io', pt: 'Mercedes-Benz.io' },
@@ -200,9 +201,10 @@ export const chapters = [
     ],
   },
   {
-    en: { h: 'Engineering', w: '2009 to 2014' },
-    pt: { h: 'Engenharia', w: '2009 a 2014' },
+    en: { h: 'Engineering', w: '2009 to 2015' },
+    pt: { h: 'Engenharia', w: '2009 a 2015' },
     items: [
+      { year: 2015, when: { en: '2015', pt: '2015' }, en: ['Six months at Sistavac, an engineering company', 'My first job after graduating, before moving into consulting.'], pt: ['Seis meses na Sistavac, uma empresa de engenharia', 'O meu primeiro emprego depois do curso, antes de passar para a consultoria.'] },
       { year: 2009, when: { en: '2009 to 2014', pt: '2009 a 2014' }, en: ['Integrated Master in Mechanical Engineering', 'Faculty of Engineering, University of Porto.'], pt: ['Mestrado Integrado em Engenharia Mecânica', 'Faculdade de Engenharia da Universidade do Porto.'] },
     ],
   },
@@ -276,7 +278,7 @@ export const about = {
   en: {
     h1: 'Engineer from Porto who ended up in strategy.',
     body: [
-      'I started at Accenture, rolling out Workday from Lisbon and Singapore. Then four years at EY, where I helped start the Electricity Sector practice and worked with utilities in Portugal, Angola and Mozambique. Since 2021 I have been at Mercedes-Benz.io, as Head of Corporate Strategy & Growth, leading a team of seven across Portugal and Germany and working directly with the CEO.',
+      'After six months at Sistavac, an engineering company, I moved into consulting at Accenture, rolling out Workday from Lisbon and Singapore. Then four years at EY, where I helped start the Electricity Sector practice and worked with utilities in Portugal, Angola and Mozambique. Since 2021 I have been at Mercedes-Benz.io, as Head of Corporate Strategy & Growth, leading a team of seven across Portugal and Germany and working directly with the CEO.',
       'The work tends to follow the same pattern. A problem nobody has framed properly, a few busy people who need to decide, and then the slow part of making the decision stick. Most strategy falls apart in that last stretch. It is also the part I enjoy most.',
       'Outside work I build things. My homelab has been running for eight years and these days it is mostly where I try out new tools. I live in Porto with my family.',
     ],
@@ -291,7 +293,7 @@ export const about = {
   pt: {
     h1: 'Engenheiro do Porto que acabou na estratégia.',
     body: [
-      'Comecei na Accenture, a implementar Workday a partir de Lisboa e Singapura. Seguiram-se quatro anos na EY, onde ajudei a lançar a área de Eletricidade e trabalhei com elétricas em Portugal, Angola e Moçambique. Desde 2021 estou na Mercedes-Benz.io, como Head of Corporate Strategy & Growth, a liderar uma equipa de sete pessoas entre Portugal e a Alemanha e a trabalhar diretamente com o CEO.',
+      'Depois de seis meses na Sistavac, uma empresa de engenharia, passei para a consultoria na Accenture, a implementar Workday a partir de Lisboa e Singapura. Seguiram-se quatro anos na EY, onde ajudei a lançar a área de Eletricidade e trabalhei com elétricas em Portugal, Angola e Moçambique. Desde 2021 estou na Mercedes-Benz.io, como Head of Corporate Strategy & Growth, a liderar uma equipa de sete pessoas entre Portugal e a Alemanha e a trabalhar diretamente com o CEO.',
       'O trabalho costuma ter o mesmo formato. Um problema que ninguém enquadrou bem, meia dúzia de pessoas ocupadas que têm de decidir, e depois a parte lenta de fazer a decisão pegar. É aí que a maior parte da estratégia se perde. É também a parte de que mais gosto.',
       'Fora do trabalho, construo coisas. Tenho um homelab a correr há oito anos e hoje serve sobretudo para experimentar ferramentas novas. Vivo no Porto com a minha família.',
     ],

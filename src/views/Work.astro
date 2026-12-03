@@ -26,7 +26,7 @@ const data = {
       </div>
       <div class="obj" id="scrub" data-tl={JSON.stringify(data)}>
         <div class="scr">
-          <div class="card" aria-live="polite"><div class="yr" id="sy">2026 · {t.today}</div><h3 id="st">{lanes.work[1][lang]}</h3><p id="sd">{outcomes[2026]}</p></div>
+          <div class="card" aria-live="polite"><div class="yr" id="sy">2026 · {t.today}</div><h3 id="st">{lanes.work[lanes.work.length - 1][lang]}</h3><p id="sd">{outcomes[2026]}</p></div>
           <div class="lanes" id="lanes"></div>
           <div class="rng"><label for="yr" class="meta">{t.year}</label><input type="range" id="yr" min="2009" max="2026" step="1" value="2026" /></div>
           <div class="ticks" aria-hidden="true"><span>2009</span><span>2015</span><span>2021</span><span>2026</span></div>
