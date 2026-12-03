@@ -3,10 +3,6 @@
 
 User-agent: *
 Allow: /
-Disallow: /legal/
-Disallow: /privacy/
-Disallow: /pt/aviso-legal/
-Disallow: /pt/privacidade/
 
 # Search engines
 User-agent: Googlebot
@@ -39,5 +35,7 @@ User-agent: Meta-ExternalAgent
 User-agent: Amazonbot
 User-agent: cohere-ai
 Allow: /
+
+# Plain text summaries for language models: /llms.txt and /llms-full.txt
 
 Sitemap: https://diogonmoura.com/sitemap.xml

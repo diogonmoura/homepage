@@ -27,6 +27,16 @@ const person = {
   address: { '@type': 'PostalAddress', addressLocality: 'Porto', addressCountry: 'PT' },
   sameAs: [LINKEDIN, 'https://github.com/diogonmoura'],
   email: 'mailto:' + EMAIL,
+  image: site + '/diogo.jpg',
+  description: meta.home.en.description,
+};
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', '@id': site + '/#site', url: site + '/', name: 'Diogo N. Moura', inLanguage: ['en', 'pt-PT'], publisher: { '@id': site + '/#person' } },
+    { ...person, '@context': undefined },
+    { '@type': page === 'about' ? 'ProfilePage' : 'WebPage', '@id': canonical + '#page', url: canonical, name: m.title, description: m.description, inLanguage: lang === 'en' ? 'en' : 'pt-PT', isPartOf: { '@id': site + '/#site' }, about: { '@id': site + '/#person' }, ...(page === 'about' ? { mainEntity: { '@id': site + '/#person' } } : {}) },
+  ],
 };
 ---
 <!doctype html>
@@ -52,7 +62,8 @@ const person = {
   <meta property="og:image" content={site + '/og.png'} />
   <meta property="og:locale" content={lang === 'en' ? 'en_GB' : 'pt_PT'} />
   <meta name="twitter:card" content="summary_large_image" />
-  {page === 'home' && <script type="application/ld+json" set:html={JSON.stringify(person)} />}
+  {!noindex && <script type="application/ld+json" set:html={JSON.stringify(graph)} />}
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="Summary for language models" />
 </head>
 <body>
   <a class="skip" href="#main">{t.skip}</a>
