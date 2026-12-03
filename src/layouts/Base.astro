@@ -42,7 +42,9 @@ const person = {
   <link rel="alternate" hreflang="pt" href={site + routes[page].pt} />
   <link rel="alternate" hreflang="x-default" href={site + routes[page].en} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <meta name="theme-color" content="#f3f2ee" />
+  <meta name="theme-color" content="#f3f2ee" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)" />
+  <script is:inline>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
   <meta property="og:type" content="website" />
   <meta property="og:title" content={m.title} />
   <meta property="og:description" content={m.description} />
@@ -61,7 +63,13 @@ const person = {
         {nav.map((k) => <a href={routes[k][lang]} aria-current={page === k ? 'page' : undefined}>{t.nav[k]}</a>)}
         <a class="lang" href={routes[page][other]} hreflang={other} lang={other === 'en' ? 'en' : 'pt-PT'} aria-label={t.otherLangLabel}>{t.otherLang}</a>
       </nav>
+      <div class="acts">
+      <button type="button" class="theme" id="theme" aria-label={t.themeLabel} title={t.themeLabel}>
+        <svg class="sun" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.2M8 13.3v1.2M1.5 8h1.2M13.3 8h1.2M3.4 3.4l.85.85M11.75 11.75l.85.85M3.4 12.6l.85-.85M11.75 4.25l.85-.85"/></svg>
+        <svg class="moon" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1z"/></svg>
+      </button>
       <a class="li" href={LINKEDIN} rel="me noopener">{t.linkedin}</a>
+      </div>
     </div>
   </header>
   <main id="main"><slot /></main>
@@ -76,5 +84,23 @@ const person = {
     </div>
   </footer>
   <script>import '../scripts/motion.js';</script>
+  <script>
+    const root = document.documentElement;
+    const mq = matchMedia('(prefers-color-scheme: dark)');
+    const meta = document.querySelectorAll('meta[name="theme-color"]');
+    const current = () => root.dataset.theme || (mq.matches ? 'dark' : 'light');
+    const syncMeta = () => meta.forEach((m) => m.setAttribute('content', current() === 'dark' ? '#141413' : '#f3f2ee'));
+    document.getElementById('theme')?.addEventListener('click', () => {
+      const next = current() === 'dark' ? 'light' : 'dark';
+      // Choosing what the system already shows returns to automatic mode.
+      try {
+        if (next === (mq.matches ? 'dark' : 'light')) { delete root.dataset.theme; localStorage.removeItem('theme'); }
+        else { root.dataset.theme = next; localStorage.setItem('theme', next); }
+      } catch (e) { root.dataset.theme = next; }
+      syncMeta();
+    });
+    mq.addEventListener('change', syncMeta);
+    syncMeta();
+  </script>
 </body>
 </html>

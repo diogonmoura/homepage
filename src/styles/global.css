@@ -2,15 +2,15 @@
 @import '@fontsource-variable/geist-mono';
 
 :root {
-  color-scheme: light;
-  --bg: #f3f2ee;
-  --ink: #1b1b19;
-  --mut: #5e5d57;
-  --line: #dddbd3;
-  --soft: #ebe9e3;
-  --panel: #fbfaf7;
-  --acc: #4447d6;
-  --accs: #e4e4f6;
+  color-scheme: light dark;
+  --bg: light-dark(#f3f2ee, #141413);
+  --ink: light-dark(#1b1b19, #ecebe6);
+  --mut: light-dark(#5e5d57, #a3a29b);
+  --line: light-dark(#dddbd3, #2b2b28);
+  --soft: light-dark(#ebe9e3, #1d1d1b);
+  --panel: light-dark(#fbfaf7, #1a1a18);
+  --acc: light-dark(#4447d6, #8f92ff);
+  --accs: light-dark(#e4e4f6, #26264a);
   --sans: 'Geist Variable', system-ui, -apple-system, sans-serif;
   --mono: 'Geist Mono Variable', ui-monospace, monospace;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
@@ -35,6 +35,17 @@ a { color: inherit; }
 .nav .ln a { text-decoration: none; color: var(--mut); padding-block: 6px; }
 .nav .ln a:hover, .nav .ln a[aria-current='page'] { color: var(--ink); }
 .nav .lang { font-family: var(--mono); font-size: 13px; }
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+.nav .acts { display: flex; align-items: center; gap: 8px; }
+.theme { display: inline-grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 1px solid transparent; border-radius: 8px; background: none; color: var(--mut); cursor: pointer; transition: color .2s, border-color .2s; }
+.theme:hover { color: var(--ink); border-color: var(--line); }
+.theme:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+.theme svg { width: 16px; height: 16px; }
+.theme .moon { display: none; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .theme .sun { display: none; } :root:not([data-theme='light']) .theme .moon { display: block; } }
+:root[data-theme='dark'] .theme .sun { display: none; }
+:root[data-theme='dark'] .theme .moon { display: block; }
 .li { border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; font-size: 14px; font-weight: 500; text-decoration: none; white-space: nowrap; }
 .li:hover { border-color: var(--mut); }
 
