@@ -62,7 +62,7 @@ export const meta = {
   },
   about: {
     en: { title: 'About · Diogo N. Moura', description: 'Engineer from Porto who ended up in strategy.' },
-    pt: { title: 'Sobre · Diogo N. Moura', description: 'Engenheiro do Porto que acabou na estratégia.' },
+    pt: { title: 'Sobre · Diogo N. Moura', description: 'Engenheiro do Porto que acabou em estratégia.' },
   },
   legal: {
     en: { title: 'Legal notice · Diogo N. Moura', description: 'Publisher identification for diogonmoura.com.' },
@@ -76,34 +76,34 @@ export const meta = {
 
 export const home = {
   en: {
-    h1: 'I turn messy problems into decisions. At night, into tools.',
+    h1: 'I turn messy problems and ideas into decisions. At night, into tools.',
     lede: 'Head of Corporate Strategy & Growth at Mercedes-Benz.io. Engineer by training. Based in Porto.',
     hint: 'Tap a line to see more.',
     now: 'Now',
     updated: 'Updated 1 December 2026',
     doors: [
       { key: 'work', title: 'What I did', text: 'Twelve years of strategy, consulting and operations' },
-      { key: 'builds', title: 'What I build', text: 'Tools I make to learn how things work' },
+      { key: 'builds', title: 'What I build', text: 'Tools I make to learn how things work and to automate the boring tasks' },
       { key: 'notebook', title: 'What I learn', text: 'Notes on what I read and study' },
     ],
     recent: 'Recently built',
     allBuilds: 'All builds',
-    close: 'Happy to talk strategy, AI and operations.',
+    close: 'Happy to talk strategy, AI, operations, technology, motorbikes, music and finance.',
   },
   pt: {
-    h1: 'Transformo problemas confusos em decisões. À noite, em ferramentas.',
+    h1: 'Transformo problemas e ideias confusas em decisões. À noite, em ferramentas.',
     lede: 'Head of Corporate Strategy & Growth na Mercedes-Benz.io. Engenheiro de formação. Vivo no Porto.',
     hint: 'Toca numa linha para ver mais.',
     now: 'Agora',
     updated: 'Atualizado a 1 de dezembro de 2026',
     doors: [
       { key: 'work', title: 'O que fiz', text: 'Doze anos de estratégia, consultoria e operações' },
-      { key: 'builds', title: 'O que construo', text: 'Ferramentas que faço para perceber como as coisas funcionam' },
+      { key: 'builds', title: 'O que construo', text: 'Ferramentas que faço para perceber como as coisas funcionam e automatizar as tarefas aborrecidas' },
       { key: 'notebook', title: 'O que aprendo', text: 'Notas sobre o que leio e estudo' },
     ],
     recent: 'Construído recentemente',
     allBuilds: 'Ver tudo',
-    close: 'Gosto de conversar sobre estratégia, IA e operações.',
+    close: 'Gosto de conversar sobre estratégia, IA, operações, tecnologia, motas, música e finanças.',
   },
 };
 
@@ -135,15 +135,15 @@ export const work = {
     stats: [
       { b: '55%', s: 'cut in annual costs' },
       { b: '+20%', s: 'local headcount in year one of a second Portugal office' },
-      { b: '3,000+', s: 'employees affected by change programmes at EY' },
-      { b: '25+', s: 'countries in the Workday roll-out at Accenture' },
+      { b: '3,000+', s: 'employees reached by change programmes' },
+      { b: '25+', s: 'countries in a technology roll-out' },
     ],
     chaptersTitle: 'Chapters',
-    close: 'Happy to talk strategy, AI and operations.',
+    close: 'Happy to talk strategy, AI, operations, technology, motorbikes, music and finance.',
   },
   pt: {
     h1: 'Doze anos nas salas onde se tomam decisões.',
-    lede: 'Seis anos em consultoria na Accenture e na EY e, desde 2021, estratégia corporativa na Mercedes-Benz.io, onde lidero uma equipa de sete pessoas entre Portugal e a Alemanha.',
+    lede: 'Seis anos em consultoria na Accenture e na EY e, desde 2021, estratégia corporativa na Mercedes-Benz.io, onde lidero uma equipa de sete entre Portugal e a Alemanha.',
     hint: 'Arrasta o ano para viajar no tempo.',
     year: 'Ano',
     today: 'hoje',
@@ -153,11 +153,11 @@ export const work = {
     stats: [
       { b: '55%', s: 'de redução nos custos anuais' },
       { b: '+20%', s: 'de equipa local no primeiro ano de um segundo escritório em Portugal' },
-      { b: '3.000+', s: 'colaboradores abrangidos por programas de mudança na EY' },
-      { b: '25+', s: 'países na implementação de Workday na Accenture' },
+      { b: '3.000+', s: 'colaboradores abrangidos por programas de mudança' },
+      { b: '25+', s: 'países na implementação de tecnologia' },
     ],
     chaptersTitle: 'Capítulos',
-    close: 'Gosto de conversar sobre estratégia, IA e operações.',
+    close: 'Gosto de conversar sobre estratégia, IA, operações, tecnologia, motas, música e finanças.',
   },
 };
 
@@ -186,9 +186,9 @@ export const chapters = [
       { year: 2025, when: { en: '2025 to now', pt: '2025 até hoje' }, en: ['Took over a Data Warehouse programme that had gone off track and got it into production', "Reset governance with the developer team and won back the stakeholders. Starting over or stopping the programme were both on the table. We needed neither."], pt: ['Peguei num programa de Data Warehouse que tinha derrapado e levei-o até produção', 'Com a equipa de desenvolvimento, refiz a governance e recuperei a confiança dos stakeholders. Recomeçar do zero ou parar o programa chegaram a estar em cima da mesa. Não foi preciso nem uma coisa nem outra.'] },
       { year: 0, when: { en: 'For the board', pt: 'Para o board' }, en: ['Assessed expansion into Eastern Europe and Latin America', "Market entry risk, regulation and how we'd staff it, written up so the board could make the call."], pt: ['Avaliei a entrada na Europa de Leste e na América Latina', 'Risco de entrada, enquadramento regulatório e como íamos ter pessoas lá, preparado para o board decidir.'] },
       { year: 2024, when: { en: '2024', pt: '2024' }, en: ["Completed the McKinsey Forward Program", "A structured programme on problem solving, communication and leading through change, done alongside the day job. It gave names and tools to things I had been doing by instinct."], pt: ["Fiz o McKinsey Forward Program", "Um programa estruturado sobre resolução de problemas, comunicação e liderar em mudança, feito em paralelo com o trabalho. Deu nomes e ferramentas a coisas que eu já fazia por instinto."] },
-      { year: 2023, when: { en: '2023', pt: '2023' }, en: ['Cut annual costs with external partners by 55% without breaking the operation', 'Renegotiated partnerships, used the resources we had better, and resized the organisation where it had grown out of shape.'], pt: ['Reduzi os custos anuais com parceiros externos em 55% sem partir a operação', 'Renegociei parcerias, aproveitámos melhor os recursos que já tínhamos e ajustámos a organização onde tinha crescido torta.'] },
-      { year: 2022, when: { en: '2022 to now', pt: '2022 até hoje' }, en: ["Took over the staffing pipeline and Global Staffing, the senior leaders' forum for people demand", 'In a time and materials business, the right people in the right place is most of the job. The forum forecasts demand and capacity and solves the hardest cases.'], pt: ['Assumi o pipeline de staffing e o Global Staffing, o fórum de líderes seniores para a procura de pessoas', 'Num negócio de time and materials, ter as pessoas certas no sítio certo é quase tudo. O fórum prevê procura e capacidade e resolve os casos mais difíceis.'] },
-      { year: 2021, when: { en: '2021', pt: '2021' }, en: ['Set up a second office in Portugal and the workforce plan behind it', "Local headcount grew 20% in year one. From the board's approval through hiring, governance and the first year of running it."], pt: ['Montei um segundo escritório em Portugal e o plano de pessoas por trás dele', 'A equipa local cresceu 20% no primeiro ano. Da aprovação do board às contratações, à governance e ao primeiro ano de funcionamento.'] },
+      { year: 2023, when: { en: '2023', pt: '2023' }, en: ['Cut annual costs with external partners by 55% without breaking the operation', 'Restructured partnerships, used the resources we had better, and resized the organisation where it had grown out of proportion.'], pt: ['Reduzi os custos anuais com parceiros externos em 55% sem partir a operação', 'Estruturei parcerias, aproveitámos melhor os recursos que já tínhamos e ajustámos a organização onde tinha crescido desproporcionalmente.'] },
+      { year: 2022, when: { en: '2022 to now', pt: '2022 até hoje' }, en: ["Took over the staffing pipeline and Global Staffing, the senior leaders' forum for allocating people", 'In a time and materials business, the right people in the right place is most of the job. The group forecasts demand and capacity and solves the hardest cases.'], pt: ['Assumi o pipeline de staffing e o Global Staffing, o fórum de líderes seniores para a alocação de pessoas', 'Num negócio de time and materials, ter as pessoas certas no sítio certo é quase tudo. O grupo prevê procura e capacidade e resolve os casos mais difíceis.'] },
+      { year: 2021, when: { en: '2021', pt: '2021' }, en: ['Set up a second office in Portugal and the workforce plan behind it', 'The local team grew from 4 to more than 50 in the first year.'], pt: ['Montei um segundo escritório em Portugal e o plano de pessoas por trás dele', 'A equipa local cresceu de 4 para mais de 50 no primeiro ano.'] },
     ],
   },
   {
@@ -198,8 +198,8 @@ export const chapters = [
       { year: 2020, when: { en: '2020', pt: '2020' }, en: ['Wrote a 10 year technology and innovation roadmap for a major electricity utility', "Presented to the management board and the C-level. It set the utility's long term investment priorities."], pt: ['Escrevi um roadmap de tecnologia e inovação a 10 anos para uma grande elétrica', 'Apresentado à administração e ao C-level. Definiu as prioridades de investimento da empresa a longo prazo.'] },
       { year: 2019, when: { en: '2019', pt: '2019' }, en: ["Part of the team that ran change management for a digital programme reaching every employee of an energy company", "More than 3,000 people. Training, communication and the patient work of getting new habits to stick."], pt: ["Fiz parte da equipa de gestão da mudança de um programa digital que chegou a todos os colaboradores de uma empresa de energia", "Mais de 3.000 pessoas. Formação, comunicação e o trabalho paciente de fazer os novos hábitos pegarem."] },
       { year: 2018, when: { en: '2018 to 2021', pt: '2018 a 2021' }, en: ["Part of the founding team of EY's Electricity Sector practice", 'Ran client projects and business development in Portugal, Angola and Mozambique.'], pt: ['Fiz parte da equipa que fundou a área de Eletricidade da EY', 'Geri projetos e desenvolvimento de negócio em Portugal, Angola e Moçambique.'] },
-      { year: 2017, when: { en: '2017 to 2018', pt: '2017 a 2018' }, en: ['Ran the PMO for a large software roll-out at a PSI20 company', "15+ projects at once, alongside the client's IT Senior Director. Mostly cadence, dependencies and escalations."], pt: ['Liderei o PMO de uma grande implementação de software numa empresa do PSI20', 'Mais de 15 projetos em simultâneo, lado a lado com o IT Senior Director do cliente. Sobretudo ritmo, dependências e escalamentos.'] },
-      { year: 2016, when: { en: '2016', pt: '2016' }, en: ['Rolled out Workday HR across 25+ countries', "Led teams in 8 Asia Pacific countries, based in Lisbon and Singapore. That's where I learned international roll-outs are won in the details, and that they rarely plan for the culture clash between countries."], pt: ['Implementei Workday em mais de 25 países', 'Com equipas em 8 países da Ásia-Pacífico, entre Lisboa e Singapura. Foi aí que aprendi que os roll-outs internacionais se ganham nos detalhes, e que quase nunca contam com o choque cultural entre países.'] },
+      { year: 2017, when: { en: '2017 to 2018', pt: '2017 a 2018' }, en: ['Part of the PMO for a large software roll-out at a PSI20 company', "15+ projects at once, alongside the client's IT Director. Mostly cadence, dependencies and resolving conflicts."], pt: ['Fiz parte do PMO de uma grande implementação de software numa empresa do PSI20', 'Mais de 15 projetos em simultâneo, lado a lado com o Diretor de IT do cliente. Sobretudo ritmo, dependências e resolução de conflitos.'] },
+      { year: 2016, when: { en: '2016', pt: '2016' }, en: ['Rolled out Workday HR across 25+ countries', "Led teams in 8 Asia Pacific countries, based in Lisbon and Singapore. That's where I learned international roll-outs are won in the details, and that they rarely plan for the culture clash between countries."], pt: ['Fiz o rollout de Workday em mais de 25 países', 'Com equipas em 8 países da Ásia-Pacífico, entre Lisboa e Singapura. Foi aí que aprendi que os roll-outs internacionais se ganham nos detalhes, e que quase nunca contam com o choque cultural entre países.'] },
       { year: 2015, when: { en: '2015', pt: '2015' }, en: ['Started in consulting on an SAP HCM project for an energy company', 'Mostly learning how large programmes run, from the inside.'], pt: ['Comecei em consultoria num projeto de SAP HCM para uma empresa de energia', 'Sobretudo a aprender, por dentro, como funcionam os grandes programas.'] },
     ],
   },
@@ -215,8 +215,8 @@ export const chapters = [
 
 export const builds = {
   en: {
-    h1: 'Things I build to understand how they work.',
-    lede: 'Small tools, mostly with AI, built in the evenings. Most I use every day. A few are finished.',
+    h1: 'Things I build to understand how they work, and to automate the boring tasks.',
+    lede: 'Small tools, these days mostly with AI, built in the evenings. Most I use every day. A few are finished.',
     hint: 'Type or use the arrow keys to explore.',
     placeholder: 'Search by name, problem or tech',
     all: 'All',
@@ -226,8 +226,8 @@ export const builds = {
     areas: 'Areas',
   },
   pt: {
-    h1: 'Coisas que construo para perceber como funcionam.',
-    lede: 'Pequenas ferramentas, quase sempre com IA, feitas à noite. A maioria uso todos os dias. Algumas já terminaram.',
+    h1: 'Coisas que construo para perceber como funcionam e automatizar as tarefas aborrecidas.',
+    lede: 'Pequenas ferramentas, (agora) quase sempre com IA, feitas à noite. A maioria uso todos os dias. Algumas já terminaram.',
     hint: 'Escreve ou usa as setas para explorar.',
     placeholder: 'Procura por nome, problema ou tecnologia',
     all: 'Tudo',
@@ -279,11 +279,11 @@ export const months = [
 
 export const about = {
   en: {
-    h1: 'Engineer from Porto who ended up in strategy.',
+    h1: 'Engineer who ended up in strategy.',
     body: [
-      'After six months as a building automation engineer at Sistavac, I moved into consulting at Accenture, rolling out Workday from Lisbon and Singapore. Then four years at EY, where I helped start the Electricity Sector practice and worked with utilities in Portugal, Angola and Mozambique. Since 2021 I have been at Mercedes-Benz.io, as Head of Corporate Strategy & Growth, leading a team of seven across Portugal and Germany and working directly with the CEO.',
-      'The work tends to follow the same pattern. A problem nobody has framed properly, a few busy people who need to decide, and then the slow part of making the decision stick. Most strategy falls apart in that last stretch. It is also the part I enjoy most.',
-      'Outside work I build things. My homelab has been running for eight years and these days it is mostly where I try out new tools. I live in Porto with my family.',
+      'After six months as a building automation engineer at Sistavac, I moved into consulting at Accenture, rolling out Workday from Lisbon and Singapore. Then four years at EY, where I helped start the Energy practice and worked with utilities in Portugal, Angola and Mozambique. Since 2021 I have been at Mercedes-Benz.io, where I became Head of Corporate Strategy & Growth, leading a team of seven across Portugal and Germany and working directly with the CEO.',
+      'The work tends to follow the same pattern. A problem nobody has framed properly, and busy people who have to decide without the right information.',
+      'Outside work I build things, mostly digital. My homelab has been running for eight years and these days it is mostly where I try out new tools. I live in Porto with my family.',
     ],
     photo: 'Diogo N. Moura, smiling, in a light overshirt in front of a wooden wall',
     cols: [
@@ -294,11 +294,11 @@ export const about = {
     close: 'Say hello.',
   },
   pt: {
-    h1: 'Engenheiro do Porto que acabou na estratégia.',
+    h1: 'Engenheiro que acabou em estratégia.',
     body: [
-      'Depois de seis meses como engenheiro de automação de edifícios na Sistavac, passei para a consultoria na Accenture, a implementar Workday a partir de Lisboa e Singapura. Seguiram-se quatro anos na EY, onde ajudei a lançar a área de Eletricidade e trabalhei com elétricas em Portugal, Angola e Moçambique. Desde 2021 estou na Mercedes-Benz.io, como Head of Corporate Strategy & Growth, a liderar uma equipa de sete pessoas entre Portugal e a Alemanha e a trabalhar diretamente com o CEO.',
-      'O trabalho costuma ter o mesmo formato. Um problema que ninguém enquadrou bem, meia dúzia de pessoas ocupadas que têm de decidir, e depois a parte lenta de fazer a decisão pegar. É aí que a maior parte da estratégia se perde. É também a parte de que mais gosto.',
-      'Fora do trabalho, construo coisas. Tenho um homelab a correr há oito anos e hoje serve sobretudo para experimentar ferramentas novas. Vivo no Porto com a minha família.',
+      'Depois de seis meses como engenheiro de automação de edifícios na Sistavac, passei para consultoria na Accenture, a implementar Workday a partir de Lisboa e Singapura. Seguiram-se quatro anos na EY, onde ajudei a lançar a área de Energia e trabalhei com elétricas em Portugal, Angola e Moçambique. Desde 2021 estou na Mercedes-Benz.io, onde cheguei a Head of Corporate Strategy & Growth, a liderar uma equipa de sete pessoas entre Portugal e a Alemanha e a trabalhar diretamente com o CEO.',
+      'O trabalho costuma ter o mesmo formato. Um problema que ninguém enquadrou bem, pessoas ocupadas que têm de decidir mas não têm a informação correta.',
+      'Fora do trabalho, construo coisas essencialmente digitais. Tenho um homelab a correr há oito anos e hoje serve sobretudo para experimentar ferramentas novas. Vivo no Porto com a minha família.',
     ],
     photo: 'Diogo N. Moura, a sorrir, de sobrecamisa clara em frente a uma parede de madeira',
     cols: [
