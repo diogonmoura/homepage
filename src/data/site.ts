@@ -130,7 +130,7 @@ export const work = {
     year: 'Year',
     today: 'today',
     lanes: { edu: 'Education', work: 'Work' },
-    between: 'Between degree and first job',
+    between: 'Between chapters',
     studying: 'Studying engineering in Porto.',
     stats: [
       { b: '55%', s: 'cut in annual costs' },
@@ -148,7 +148,7 @@ export const work = {
     year: 'Ano',
     today: 'hoje',
     lanes: { edu: 'Formação', work: 'Trabalho' },
-    between: 'Entre o curso e o primeiro emprego',
+    between: 'Entre capítulos',
     studying: 'A estudar engenharia no Porto.',
     stats: [
       { b: '55%', s: 'de redução nos custos anuais' },
