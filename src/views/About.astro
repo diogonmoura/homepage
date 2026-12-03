@@ -10,7 +10,7 @@ const t = about[lang];
   <section class="hero band">
     <div class="wrap">
       <div class="prose"><h1>{t.h1}</h1>{t.body.map((p) => <p>{p}</p>)}</div>
-      <div class="photo" role="img" aria-label={t.photo}>{t.photo}</div>
+      <picture><source srcset="/diogo.webp" type="image/webp" /><img class="photo" src="/diogo.jpg" width="960" height="1200" alt={t.photo} decoding="async" /></picture>
     </div>
   </section>
   <section class="sec band">

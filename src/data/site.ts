@@ -285,7 +285,7 @@ export const about = {
       'The work tends to follow the same pattern. A problem nobody has framed properly, a few busy people who need to decide, and then the slow part of making the decision stick. Most strategy falls apart in that last stretch. It is also the part I enjoy most.',
       'Outside work I build things. My homelab has been running for eight years and these days it is mostly where I try out new tools. I live in Porto with my family.',
     ],
-    photo: 'Photo coming soon',
+    photo: 'Diogo N. Moura, smiling, in a light overshirt in front of a wooden wall',
     cols: [
       { h: 'How I think', l: ['Useful AI changes a decision, cuts cost or fits an existing workflow.', 'A decision beats a 60 slide deck.', 'The boring details decide whether a rollout lands.'] },
       { h: 'Education', l: ['Integrated Master, Mechanical Engineering, FEUP', 'Post graduation, Applied Management, NOVA SBE, with distinction', 'Executive Presence and Influence, INSEAD', 'McKinsey Forward Program', 'Claude certifications (Anthropic), Certified SAFe Agilist'] },
@@ -300,7 +300,7 @@ export const about = {
       'O trabalho costuma ter o mesmo formato. Um problema que ninguém enquadrou bem, meia dúzia de pessoas ocupadas que têm de decidir, e depois a parte lenta de fazer a decisão pegar. É aí que a maior parte da estratégia se perde. É também a parte de que mais gosto.',
       'Fora do trabalho, construo coisas. Tenho um homelab a correr há oito anos e hoje serve sobretudo para experimentar ferramentas novas. Vivo no Porto com a minha família.',
     ],
-    photo: 'Fotografia em breve',
+    photo: 'Diogo N. Moura, a sorrir, de sobrecamisa clara em frente a uma parede de madeira',
     cols: [
       { h: 'Como penso', l: ['IA útil muda uma decisão, reduz custos ou encaixa num processo que já existe.', 'Uma decisão vale mais do que um deck de 60 slides.', 'São os detalhes aborrecidos que decidem se uma implementação resulta.'] },
       { h: 'Formação', l: ['Mestrado Integrado em Engenharia Mecânica, FEUP', 'Pós-graduação em Gestão Aplicada, NOVA SBE, com distinção', 'Executive Presence and Influence, INSEAD', 'McKinsey Forward Program', 'Certificações Claude (Anthropic), SAFe Agilist'] },
