@@ -171,7 +171,7 @@ export const lanes = {
   ],
   work: [
     { from: 2014.84, to: 2015.4, en: 'Sistavac', pt: 'Sistavac' },
-    { from: 2015, to: 2017.84, en: 'Accenture', pt: 'Accenture' },
+    { from: 2015, to: 2017.8, en: 'Accenture', pt: 'Accenture' },
     { from: 2017.84, to: 2021, en: 'EY', pt: 'EY' },
     { from: 2021, to: 2026.99, en: 'Mercedes-Benz.io', pt: 'Mercedes-Benz.io' },
   ],
