@@ -170,7 +170,7 @@ export const lanes = {
     { from: 2024, to: 2024.9, en: 'McKinsey Forward Program', pt: 'McKinsey Forward Program' },
   ],
   work: [
-    { from: 2014.9, to: 2015.7, en: 'Sistavac', pt: 'Sistavac' },
+    { from: 2014.84, to: 2015.4, en: 'Sistavac', pt: 'Sistavac' },
     { from: 2015, to: 2017, en: 'Accenture', pt: 'Accenture' },
     { from: 2017, to: 2021, en: 'EY', pt: 'EY' },
     { from: 2021, to: 2026.99, en: 'Mercedes-Benz.io', pt: 'Mercedes-Benz.io' },
@@ -204,7 +204,7 @@ export const chapters = [
     en: { h: 'Engineering', w: '2009 to 2015' },
     pt: { h: 'Engenharia', w: '2009 a 2015' },
     items: [
-      { year: 2015, when: { en: '2015', pt: '2015' }, en: ['Building automation engineer at Sistavac', 'Six months at an engineering company, my first job after graduating, before moving into consulting.'], pt: ['Engenheiro de automação de edifícios na Sistavac', 'Seis meses numa empresa de engenharia, o meu primeiro emprego depois do curso, antes de passar para a consultoria.'] },
+      { year: 2014, when: { en: '2014 to 2015', pt: '2014 a 2015' }, en: ['Building automation engineer at Sistavac', 'My first job, at an engineering company. I started four days after finishing my degree and stayed six months, before moving into consulting.'], pt: ['Engenheiro de automação de edifícios na Sistavac', 'O meu primeiro emprego, numa empresa de engenharia. Comecei quatro dias depois de terminar o curso e fiquei seis meses, antes de passar para a consultoria.'] },
       { year: 2009, when: { en: '2009 to 2014', pt: '2009 a 2014' }, en: ['Integrated Master in Mechanical Engineering', 'Faculty of Engineering, University of Porto.'], pt: ['Mestrado Integrado em Engenharia Mecânica', 'Faculdade de Engenharia da Universidade do Porto.'] },
     ],
   },
