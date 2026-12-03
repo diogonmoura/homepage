@@ -2,15 +2,15 @@
 @import '@fontsource-variable/geist-mono';
 
 :root {
-  color-scheme: light dark;
-  --bg: light-dark(#ffffff, #0e0e10);
-  --ink: light-dark(#111113, #ededef);
-  --mut: light-dark(#63636a, #9a9aa3);
-  --line: light-dark(#e8e8ec, #232327);
-  --soft: light-dark(#f6f6f8, #16161a);
-  --panel: light-dark(#ffffff, #141417);
-  --acc: light-dark(#4b4fe0, #8a8dff);
-  --accs: light-dark(#ececfd, #23234a);
+  color-scheme: light;
+  --bg: #f3f2ee;
+  --ink: #1b1b19;
+  --mut: #5e5d57;
+  --line: #dddbd3;
+  --soft: #ebe9e3;
+  --panel: #fbfaf7;
+  --acc: #4447d6;
+  --accs: #e4e4f6;
   --sans: 'Geist Variable', system-ui, -apple-system, sans-serif;
   --mono: 'Geist Mono Variable', ui-monospace, monospace;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
