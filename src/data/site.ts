@@ -171,8 +171,8 @@ export const lanes = {
   ],
   work: [
     { from: 2014.84, to: 2015.4, en: 'Sistavac', pt: 'Sistavac' },
-    { from: 2015, to: 2017, en: 'Accenture', pt: 'Accenture' },
-    { from: 2017, to: 2021, en: 'EY', pt: 'EY' },
+    { from: 2015, to: 2017.84, en: 'Accenture', pt: 'Accenture' },
+    { from: 2017.84, to: 2021, en: 'EY', pt: 'EY' },
     { from: 2021, to: 2026.99, en: 'Mercedes-Benz.io', pt: 'Mercedes-Benz.io' },
   ],
 };
@@ -195,9 +195,9 @@ export const chapters = [
     pt: { h: 'Consultoria', w: '2015 a 2021' },
     items: [
       { year: 2020, when: { en: '2020', pt: '2020' }, en: ['Wrote a 10 year technology and innovation roadmap for a major electricity utility', "Presented to the management board and the C-level. It set the utility's long term investment priorities."], pt: ['Escrevi um roadmap de tecnologia e inovação a 10 anos para uma grande elétrica', 'Apresentado à administração e ao C-level. Definiu as prioridades de investimento da empresa a longo prazo.'] },
-      { year: 2019, when: { en: '2019', pt: '2019' }, en: ["Ran the change management of a digital programme that reached every employee of an energy company", "More than 3,000 people. Training, communication and the patient work of getting new habits to stick."], pt: ["Fiz a gestão da mudança de um programa digital que chegou a todos os colaboradores de uma empresa de energia", "Mais de 3.000 pessoas. Formação, comunicação e o trabalho paciente de fazer os novos hábitos pegarem."] },
+      { year: 2019, when: { en: '2019', pt: '2019' }, en: ["Part of the team that ran change management for a digital programme reaching every employee of an energy company", "More than 3,000 people. Training, communication and the patient work of getting new habits to stick."], pt: ["Fiz parte da equipa de gestão da mudança de um programa digital que chegou a todos os colaboradores de uma empresa de energia", "Mais de 3.000 pessoas. Formação, comunicação e o trabalho paciente de fazer os novos hábitos pegarem."] },
       { year: 2018, when: { en: '2018 to 2021', pt: '2018 a 2021' }, en: ["Part of the founding team of EY's Electricity Sector practice", 'Ran client projects and business development in Portugal, Angola and Mozambique.'], pt: ['Fiz parte da equipa que fundou a área de Eletricidade da EY', 'Geri projetos e desenvolvimento de negócio em Portugal, Angola e Moçambique.'] },
-      { year: 2017, when: { en: '2017', pt: '2017' }, en: ['Ran the PMO for a large software roll-out at a PSI20 company', "15+ projects at once, alongside the client's IT Senior Director. Mostly cadence, dependencies and escalations."], pt: ['Liderei o PMO de uma grande implementação de software numa empresa do PSI20', 'Mais de 15 projetos em simultâneo, lado a lado com o IT Senior Director do cliente. Sobretudo ritmo, dependências e escalamentos.'] },
+      { year: 2017, when: { en: '2017 to 2018', pt: '2017 a 2018' }, en: ['Ran the PMO for a large software roll-out at a PSI20 company', "15+ projects at once, alongside the client's IT Senior Director. Mostly cadence, dependencies and escalations."], pt: ['Liderei o PMO de uma grande implementação de software numa empresa do PSI20', 'Mais de 15 projetos em simultâneo, lado a lado com o IT Senior Director do cliente. Sobretudo ritmo, dependências e escalamentos.'] },
       { year: 2016, when: { en: '2016', pt: '2016' }, en: ['Rolled out Workday HR across 25+ countries', "Led teams in 8 Asia Pacific countries, based in Lisbon and Singapore. That's where I learned international roll-outs are won in the details, and that they rarely plan for the culture clash between countries."], pt: ['Implementei Workday em mais de 25 países', 'Com equipas em 8 países da Ásia-Pacífico, entre Lisboa e Singapura. Foi aí que aprendi que os roll-outs internacionais se ganham nos detalhes, e que quase nunca contam com o choque cultural entre países.'] },
       { year: 2015, when: { en: '2015', pt: '2015' }, en: ['Joined Accenture on an SAP HR project for an energy company', 'Mostly learning how large programmes run, from the inside.'], pt: ['Entrei na Accenture num projeto de SAP HR para uma empresa de energia', 'Sobretudo a aprender, por dentro, como funcionam os grandes programas.'] },
     ],
