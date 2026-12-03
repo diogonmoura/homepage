@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://diogonmoura.com/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diogonmoura.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://diogonmoura.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diogonmoura.com/"/>
+  </url>
+  <url>
+    <loc>https://diogonmoura.com/pt/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diogonmoura.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://diogonmoura.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diogonmoura.com/"/>
+  </url>
+  <url>
+    <loc>https://diogonmoura.com/work/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diogonmoura.com/work/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://diogonmoura.com/pt/trabalho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diogonmoura.com/work/"/>
+  </url>
+  <url>
+    <loc>https://diogonmoura.com/pt/trabalho/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diogonmoura.com/work/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://diogonmoura.com/pt/trabalho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diogonmoura.com/work/"/>
+  </url>
+  <url>
+    <loc>https://diogonmoura.com/builds/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diogonmoura.com/builds/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://diogonmoura.com/pt/construo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diogonmoura.com/builds/"/>
+  </url>
+  <url>
+    <loc>https://diogonmoura.com/pt/construo/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diogonmoura.com/builds/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://diogonmoura.com/pt/construo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diogonmoura.com/builds/"/>
+  </url>
+  <url>
+    <loc>https://diogonmoura.com/notebook/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diogonmoura.com/notebook/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://diogonmoura.com/pt/caderno/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diogonmoura.com/notebook/"/>
+  </url>
+  <url>
+    <loc>https://diogonmoura.com/pt/caderno/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diogonmoura.com/notebook/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://diogonmoura.com/pt/caderno/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diogonmoura.com/notebook/"/>
+  </url>
+  <url>
+    <loc>https://diogonmoura.com/about/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diogonmoura.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://diogonmoura.com/pt/sobre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diogonmoura.com/about/"/>
+  </url>
+  <url>
+    <loc>https://diogonmoura.com/pt/sobre/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diogonmoura.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://diogonmoura.com/pt/sobre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diogonmoura.com/about/"/>
+  </url>
+</urlset>

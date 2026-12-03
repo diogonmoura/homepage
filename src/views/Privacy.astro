@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import { EMAIL, type Lang } from '../data/site';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const mail = `mailto:${EMAIL}`;
+---
+<Base lang={lang} page="privacy" noindex>
+  <div class="band"><article class="wrap doc">
+  {lang === 'en' ? (
+    <Fragment>
+      <h1>Privacy</h1>
+      <p>In effect since 10 May 2026 · Last updated 3 December 2026</p>
+      <p>This page explains, in plain language, what data this website collects about you. Today the answer is: <strong>nothing</strong>.</p>
+      <h2>What this site does</h2>
+      <p>diogonmoura.com is a static website made of HTML, CSS, images and a small amount of JavaScript for the interactive panels. There is no application, no database, no contact form, no analytics, no advertising, no embedded videos, no chat widget and no third party tracker.</p>
+      <h2>What this site stores about you</h2>
+      <ul>
+        <li><strong>No cookies.</strong> The site sets no cookies and runs no third party scripts that could set them.</li>
+        <li><strong>No analytics.</strong> No measurement service of any kind.</li>
+        <li><strong>No personal data submission.</strong> There is no form. The only ways to contact me are external (LinkedIn or email), and data you send there is governed by those services' policies.</li>
+      </ul>
+      <h2>Server logs</h2>
+      <p>The site is served through Cloudflare's content delivery network. Cloudflare may keep technical logs (IP address, timestamp, requested URL, user agent) to operate the network and mitigate abuse. I do not access these logs and do not use them for analytics or profiling. See <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare's privacy policy</a>.</p>
+      <h2>Fonts</h2>
+      <p>Fonts are served from this website itself. No request is made to Google Fonts or any other font service.</p>
+      <h2>If anything changes</h2>
+      <p>If I ever add analytics, a form or any other feature that processes personal data, this page will be updated the same day, with a cookie banner if cookies become involved.</p>
+      <h2>Your rights</h2>
+      <p>Under the GDPR (Regulation (EU) 2016/679) you have the rights of access, rectification, erasure, restriction, portability and objection. Because this site does not process personal data, there is nothing to access or erase from my side. You can still write to <a href={mail}>{EMAIL}</a>, or file a complaint with the Portuguese data protection authority, the <a href="https://www.cnpd.pt/" rel="noopener">CNPD</a>.</p>
+      <h2>Data controller</h2>
+      <p>Diogo N. Moura · Porto, Portugal · <a href={mail}>{EMAIL}</a></p>
+    </Fragment>
+  ) : (
+    <Fragment>
+      <h1>Privacidade</h1>
+      <p>Em vigor desde 10 de maio de 2026 · Última atualização a 3 de dezembro de 2026</p>
+      <p>Esta página explica, em linguagem simples, que dados este sítio recolhe sobre si. Hoje a resposta é: <strong>nenhum</strong>.</p>
+      <h2>O que este sítio faz</h2>
+      <p>diogonmoura.com é um sítio estático feito de HTML, CSS, imagens e um pouco de JavaScript para os painéis interativos. Não tem aplicação, base de dados, formulário de contacto, analytics, publicidade, vídeos embebidos, widget de chat nem rastreadores de terceiros.</p>
+      <h2>O que este sítio guarda sobre si</h2>
+      <ul>
+        <li><strong>Nenhum cookie.</strong> O sítio não define cookies nem corre scripts de terceiros que os possam definir.</li>
+        <li><strong>Nenhum analytics.</strong> Nenhum serviço de medição.</li>
+        <li><strong>Nenhuma submissão de dados pessoais.</strong> Não existe formulário. As únicas formas de contacto são externas (LinkedIn ou email), e os dados que enviar por esses canais são regidos pelas políticas desses serviços.</li>
+      </ul>
+      <h2>Logs do servidor</h2>
+      <p>O sítio é servido através da rede de distribuição de conteúdos da Cloudflare, que poderá manter logs técnicos (endereço IP, data e hora, URL pedido, user agent) para operar a rede e mitigar abusos. Não acedo a estes logs nem os uso para analytics ou perfilagem. Ver a <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">política de privacidade da Cloudflare</a>.</p>
+      <h2>Tipos de letra</h2>
+      <p>Os tipos de letra são servidos pelo próprio sítio. Não é feito nenhum pedido ao Google Fonts nem a outro serviço de tipos de letra.</p>
+      <h2>Se algo mudar</h2>
+      <p>Se algum dia adicionar analytics, um formulário ou outra funcionalidade que trate dados pessoais, esta página será atualizada no mesmo dia, com um banner de cookies se passarem a existir cookies.</p>
+      <h2>Os seus direitos</h2>
+      <p>Ao abrigo do RGPD (Regulamento (UE) 2016/679) tem direitos de acesso, retificação, apagamento, limitação, portabilidade e oposição. Como este sítio não trata dados pessoais, do meu lado não há nada a aceder ou apagar. Pode na mesma escrever para <a href={mail}>{EMAIL}</a>, ou apresentar reclamação à <a href="https://www.cnpd.pt/" rel="noopener">CNPD</a>.</p>
+      <h2>Responsável pelo tratamento</h2>
+      <p>Diogo N. Moura · Porto, Portugal · <a href={mail}>{EMAIL}</a></p>
+    </Fragment>
+  )}
+  </article></div>
+</Base>

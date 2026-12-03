@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import Close from '../components/Close.astro';
+import { about, type Lang } from '../data/site';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = about[lang];
+---
+<Base lang={lang} page="about">
+  <section class="hero band">
+    <div class="wrap">
+      <div class="prose"><h1>{t.h1}</h1>{t.body.map((p) => <p>{p}</p>)}</div>
+      <div class="photo" role="img" aria-label={t.photo}>{t.photo}</div>
+    </div>
+  </section>
+  <section class="sec band">
+    <div class="wrap cols">
+      {t.cols.map((c, i) => <div data-animate data-animate-delay={String(i * 80)}><h3>{c.h}</h3><ul>{c.l.map((x) => <li>{x}</li>)}</ul></div>)}
+    </div>
+  </section>
+  <Close lang={lang} text={t.close} />
+</Base>

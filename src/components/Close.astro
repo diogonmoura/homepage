@@ -1,0 +1,8 @@
+---
+import { ui, LINKEDIN, type Lang } from '../data/site';
+interface Props { lang: Lang; text: string }
+const { lang, text } = Astro.props;
+---
+<section class="close band">
+  <div class="wrap"><h2 data-animate>{text}</h2><a class="cta" href={LINKEDIN} rel="noopener">{ui[lang].messageMe}</a></div>
+</section>

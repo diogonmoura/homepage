@@ -1,8 +1,4 @@
-.DS_Store
-*.swp
-.vscode/
-.idea/
 node_modules/
-.wrangler/
-.cloudflare/
-*.log
+dist/
+.astro/
+.DS_Store

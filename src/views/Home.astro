@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import Close from '../components/Close.astro';
+import { home, now, projects, statusLabel, routes, type Lang } from '../data/site';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = home[lang];
+---
+<Base lang={lang} page="home">
+  <section class="hero band">
+    <div class="wrap">
+      <div>
+        <h1>{t.h1}</h1>
+        <p class="lede">{t.lede}</p>
+        <p class="meta">{t.hint}</p>
+      </div>
+      <div class="obj" id="now">
+        <div class="nowhd"><span class="live"><span class="dot" aria-hidden="true"></span>{t.now}</span><span>{t.updated}</span></div>
+        {now[lang].map((r, i) => (
+          <div class="row" data-open={i === 0 ? '' : undefined}>
+            <button type="button" aria-expanded={i === 0 ? 'true' : 'false'} aria-controls={`now-${i}`}>
+              <span class="k">{r.k}</span><span class="v">{r.v}</span><span class="ch" aria-hidden="true">›</span>
+            </button>
+            <p class="d" id={`now-${i}`}>{r.d}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+  <div class="band"><div class="wrap doors">
+    {t.doors.map((d) => <a href={routes[d.key as 'work'][lang]}><b>{d.title}</b><span>{d.text}</span></a>)}
+  </div></div>
+  <section class="sec band">
+    <div class="wrap">
+      <div class="sec-hd"><h2>{t.recent}</h2><a href={routes.builds[lang]}>{t.allBuilds} →</a></div>
+      <div class="list">
+        {projects.slice(0, 4).map((p, i) => (
+          <div class="it" data-animate data-animate-delay={String(i * 60)}><b>{p[lang][0]}</b><span>{statusLabel[p.status as 'active'][lang]}</span><p>{p[lang][1]}</p></div>
+        ))}
+      </div>
+    </div>
+  </section>
+  <Close lang={lang} text={t.close} />
+</Base>
+<script>
+  const box = document.getElementById('now');
+  box?.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest('button');
+    if (!b) return;
+    const row = b.parentElement!;
+    const open = row.hasAttribute('data-open');
+    row.toggleAttribute('data-open', !open);
+    b.setAttribute('aria-expanded', String(!open));
+  });
+</script>

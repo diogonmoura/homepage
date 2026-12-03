@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import Close from '../components/Close.astro';
+import { notebook, months, entryType, home, type Lang } from '../data/site';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = notebook[lang];
+---
+<Base lang={lang} page="notebook">
+  <section class="hero band" style="padding-bottom:0">
+    <div class="wrap one"><div><h1>{t.h1}</h1><p class="lede">{t.lede}</p></div></div>
+  </section>
+  <section class="sec band">
+    <div class="wrap">
+      {months.map((m) => (
+        <div class="month" data-animate>
+          <h3>{m[lang]}</h3>
+          <div>{m.entries.map((e) => <div class="entry"><div class="t">{entryType[e.type as 'reading'][lang]}</div><b>{e[lang][0]}</b><p>{e[lang][1]}</p></div>)}</div>
+        </div>
+      ))}
+    </div>
+  </section>
+  <Close lang={lang} text={home[lang].close} />
+</Base>

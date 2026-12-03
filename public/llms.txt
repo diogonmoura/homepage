@@ -1,0 +1,46 @@
+# Diogo N. Moura
+
+> Head of Corporate Strategy & Growth at Mercedes-Benz.io, based in Porto, Portugal. Engineer by training. Turns messy problems into decisions, and in his spare time builds tools, mostly with AI. Twelve years across consulting (Accenture, EY) and corporate leadership.
+
+## Now (December 2026)
+
+- Working on: AI adoption at Mercedes-Benz.io, turning AI pilots into everyday tools, and shaping new business models now that AI compresses the effort it takes to produce work.
+- Building: a homelab with a personal AI agent.
+- Learning: how strong product teams work (discovery, the four risks, outcomes over features).
+- Reading: Inspired, by Marty Cagan.
+
+## Selected outcomes
+
+Corporate leadership, 2021 to now:
+- Designed an internal AI strategy: operating model, governance framework and adoption roadmap (2026).
+- Recovered a critical data warehouse programme that had gone off track and shipped it to production (2025 to now).
+- Built a workforce plan for international scaling (2024 to now).
+- Drove a cost transformation that delivered 55% in annual savings (2023).
+- Stood up an office from zero, +20% headcount in year one (2021).
+
+Consulting, 2015 to 2021:
+- Architected a 10 year technology and innovation roadmap for a major utility (2020).
+- Led a PMO for a large software implementation, 15+ concurrent initiatives (2018).
+- Led human capital transformation across 25+ countries (2017).
+
+## Builds
+
+Homelab and personal agent, Skill Flow (map of AI agent skills across a software lifecycle), a studio coaching tracker, a house search tracker, a meal planner (paused) and a geo scanner that checked whether AI answer engines recommend a brand (finished).
+
+## Background
+
+- Education: Integrated Master in Mechanical Engineering, FEUP (2009 to 2014); Post graduation in Applied Management, NOVA SBE, with distinction (2018 to 2019); Executive Presence and Influence, INSEAD (2022 to 2023); McKinsey Forward Program (2024).
+- Languages: Portuguese (native), English (full proficiency), Spanish (basic).
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/diogonmoura
+- Email: contact@diogonmoura.com
+
+## Pages
+
+- [Home](https://diogonmoura.com/) · [Início](https://diogonmoura.com/pt/)
+- [Work](https://diogonmoura.com/work/) · [Trabalho](https://diogonmoura.com/pt/trabalho/)
+- [Builds](https://diogonmoura.com/builds/) · [Construo](https://diogonmoura.com/pt/construo/)
+- [Notebook](https://diogonmoura.com/notebook/) · [Caderno](https://diogonmoura.com/pt/caderno/)
+- [About](https://diogonmoura.com/about/) · [Sobre](https://diogonmoura.com/pt/sobre/)

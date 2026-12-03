@@ -1,0 +1,304 @@
+// All site copy, EN and PT. Edit text here; pages read from this file.
+// Rules: employer names only in biography, never tied to outcomes.
+// Family only in general terms. No client data for builds.
+
+export type Lang = 'en' | 'pt';
+
+export const LINKEDIN = 'https://www.linkedin.com/in/diogonmoura';
+export const EMAIL = 'contact@diogonmoura.com';
+
+// Route map: page key -> path per language. The language switch uses this
+// to land on the same page in the other language.
+export const routes = {
+  home: { en: '/', pt: '/pt/' },
+  work: { en: '/work/', pt: '/pt/trabalho/' },
+  builds: { en: '/builds/', pt: '/pt/construo/' },
+  notebook: { en: '/notebook/', pt: '/pt/caderno/' },
+  about: { en: '/about/', pt: '/pt/sobre/' },
+  legal: { en: '/legal/', pt: '/pt/aviso-legal/' },
+  privacy: { en: '/privacy/', pt: '/pt/privacidade/' },
+} as const;
+export type PageKey = keyof typeof routes;
+
+export const ui = {
+  en: {
+    nav: { work: 'Work', builds: 'Builds', notebook: 'Notebook', about: 'About' },
+    otherLang: 'PT',
+    otherLangLabel: 'Ler em português',
+    linkedin: 'LinkedIn',
+    messageMe: 'Message me on LinkedIn',
+    skip: 'Skip to content',
+    footer: { legal: 'Legal', privacy: 'Privacy', place: 'Porto' },
+  },
+  pt: {
+    nav: { work: 'Trabalho', builds: 'Construo', notebook: 'Caderno', about: 'Sobre' },
+    otherLang: 'EN',
+    otherLangLabel: 'Read in English',
+    linkedin: 'LinkedIn',
+    messageMe: 'Fala comigo no LinkedIn',
+    skip: 'Saltar para o conteúdo',
+    footer: { legal: 'Aviso legal', privacy: 'Privacidade', place: 'Porto' },
+  },
+};
+
+export const meta = {
+  home: {
+    en: { title: 'Diogo N. Moura', description: 'Head of Corporate Strategy & Growth at Mercedes-Benz.io. Engineer by training, based in Porto. I turn messy problems into decisions, and at night into tools.' },
+    pt: { title: 'Diogo N. Moura', description: 'Head of Corporate Strategy & Growth na Mercedes-Benz.io. Engenheiro de formação, no Porto. Transformo problemas confusos em decisões e, à noite, em ferramentas.' },
+  },
+  work: {
+    en: { title: 'Work · Diogo N. Moura', description: 'Twelve years across consulting and corporate leadership: AI strategy, programme recovery, cost transformation and scaling.' },
+    pt: { title: 'Trabalho · Diogo N. Moura', description: 'Doze anos entre consultoria e liderança em empresa: estratégia de IA, recuperação de programas, transformação de custos e crescimento.' },
+  },
+  builds: {
+    en: { title: 'Builds · Diogo N. Moura', description: 'Small tools I build in the evenings, mostly with AI, to understand how things work.' },
+    pt: { title: 'Construo · Diogo N. Moura', description: 'Pequenas ferramentas que construo à noite, quase sempre com IA, para perceber como as coisas funcionam.' },
+  },
+  notebook: {
+    en: { title: 'Notebook · Diogo N. Moura', description: 'What I am learning and reading, one month at a time.' },
+    pt: { title: 'Caderno · Diogo N. Moura', description: 'O que estou a aprender e a ler, um mês de cada vez.' },
+  },
+  about: {
+    en: { title: 'About · Diogo N. Moura', description: 'Engineer from Porto who ended up in strategy.' },
+    pt: { title: 'Sobre · Diogo N. Moura', description: 'Engenheiro do Porto que acabou na estratégia.' },
+  },
+  legal: {
+    en: { title: 'Legal notice · Diogo N. Moura', description: 'Publisher identification for diogonmoura.com.' },
+    pt: { title: 'Aviso legal · Diogo N. Moura', description: 'Identificação do editor de diogonmoura.com.' },
+  },
+  privacy: {
+    en: { title: 'Privacy · Diogo N. Moura', description: 'What this website collects about you: nothing.' },
+    pt: { title: 'Privacidade · Diogo N. Moura', description: 'O que este sítio recolhe sobre si: nada.' },
+  },
+};
+
+export const home = {
+  en: {
+    h1: 'I turn messy problems into decisions. At night, into tools.',
+    lede: 'Head of Corporate Strategy & Growth at Mercedes-Benz.io. Engineer by training. Based in Porto.',
+    hint: 'Tap a line to see more.',
+    now: 'Now',
+    updated: 'Updated 1 December 2026',
+    doors: [
+      { key: 'work', title: 'What I did', text: 'Twelve years of strategy, consulting and operations' },
+      { key: 'builds', title: 'What I build', text: 'Tools I make to learn how things work' },
+      { key: 'notebook', title: 'What I learn', text: 'A monthly notebook of what I read and study' },
+    ],
+    recent: 'Recently built',
+    allBuilds: 'All builds',
+    close: 'Happy to talk strategy, AI and operations.',
+  },
+  pt: {
+    h1: 'Transformo problemas confusos em decisões. À noite, em ferramentas.',
+    lede: 'Head of Corporate Strategy & Growth na Mercedes-Benz.io. Engenheiro de formação. Vivo no Porto.',
+    hint: 'Toca numa linha para ver mais.',
+    now: 'Agora',
+    updated: 'Atualizado a 1 de dezembro de 2026',
+    doors: [
+      { key: 'work', title: 'O que fiz', text: 'Doze anos de estratégia, consultoria e operações' },
+      { key: 'builds', title: 'O que construo', text: 'Ferramentas que faço para perceber como as coisas funcionam' },
+      { key: 'notebook', title: 'O que aprendo', text: 'Um caderno mensal do que leio e estudo' },
+    ],
+    recent: 'Construído recentemente',
+    allBuilds: 'Ver tudo',
+    close: 'Gosto de conversar sobre estratégia, IA e operações.',
+  },
+};
+
+export const now = {
+  en: [
+    { k: 'Working on', v: 'AI adoption at Mercedes-Benz.io', d: 'Turning AI pilots into everyday tools, and shaping new business models now that AI compresses the effort it takes to produce work.' },
+    { k: 'Building', v: 'Homelab and personal agent', d: 'My own assistant, running on a small server at home.' },
+    { k: 'Learning', v: 'How strong product teams work', d: 'Discovery, the four risks, outcomes over features.' },
+    { k: 'Reading', v: 'Inspired, by Marty Cagan', d: 'Notes go to the notebook at the end of the month.' },
+  ],
+  pt: [
+    { k: 'A trabalhar em', v: 'Adoção de IA na Mercedes-Benz.io', d: 'Transformar pilotos de IA em ferramentas do dia a dia, e desenhar novos modelos de negócio agora que a IA comprime o esforço de produzir.' },
+    { k: 'A construir', v: 'Homelab e agente pessoal', d: 'O meu próprio assistente, a correr num pequeno servidor em casa.' },
+    { k: 'A aprender', v: 'Como trabalham as boas equipas de produto', d: 'Discovery, os quatro riscos, resultados em vez de features.' },
+    { k: 'A ler', v: 'Inspired, de Marty Cagan', d: 'As notas vão para o caderno no fim do mês.' },
+  ],
+};
+
+export const work = {
+  en: {
+    h1: 'Twelve years in the rooms where decisions get made.',
+    lede: 'Six years in consulting at Accenture and EY, and since 2021 corporate strategy at Mercedes-Benz.io, where I lead a team of seven across Portugal and Germany.',
+    hint: 'Drag the year to travel through it.',
+    year: 'Year',
+    today: 'today',
+    lanes: { edu: 'Education', work: 'Work' },
+    between: 'Between degree and first job',
+    studying: 'Studying engineering in Porto.',
+    stats: [
+      { b: '55%', s: 'cut in annual costs' },
+      { b: '+20%', s: 'local headcount in year one of the Portugal office' },
+      { b: '3,000+', s: 'employees affected by change programmes at EY' },
+      { b: '25+', s: 'countries in the Workday roll-out at Accenture' },
+    ],
+    chaptersTitle: 'Chapters',
+    close: 'Happy to talk strategy, AI and operations.',
+  },
+  pt: {
+    h1: 'Doze anos nas salas onde se tomam decisões.',
+    lede: 'Seis anos em consultoria na Accenture e na EY e, desde 2021, estratégia corporativa na Mercedes-Benz.io, onde lidero uma equipa de sete pessoas entre Portugal e a Alemanha.',
+    hint: 'Arrasta o ano para viajar no tempo.',
+    year: 'Ano',
+    today: 'hoje',
+    lanes: { edu: 'Formação', work: 'Trabalho' },
+    between: 'Entre o curso e o primeiro emprego',
+    studying: 'A estudar engenharia no Porto.',
+    stats: [
+      { b: '55%', s: 'de redução nos custos anuais' },
+      { b: '+20%', s: 'de equipa local no primeiro ano do escritório em Portugal' },
+      { b: '3.000+', s: 'colaboradores abrangidos por programas de mudança na EY' },
+      { b: '25+', s: 'países na implementação de Workday na Accenture' },
+    ],
+    chaptersTitle: 'Capítulos',
+    close: 'Gosto de conversar sobre estratégia, IA e operações.',
+  },
+};
+
+// Timeline for the scrubber. Years are [start, end).
+export const lanes = {
+  edu: [
+    { from: 2009, to: 2014, en: 'Mechanical Engineering, FEUP', pt: 'Engenharia Mecânica, FEUP' },
+    { from: 2018, to: 2019, en: 'Applied Management, NOVA SBE', pt: 'Gestão Aplicada, NOVA SBE' },
+    { from: 2022, to: 2023, en: 'Executive Presence, INSEAD', pt: 'Executive Presence, INSEAD' },
+    { from: 2024, to: 2024.9, en: 'McKinsey Forward Program', pt: 'McKinsey Forward Program' },
+  ],
+  work: [
+    { from: 2015, to: 2017, en: 'Accenture', pt: 'Accenture' },
+    { from: 2017, to: 2021, en: 'EY', pt: 'EY' },
+    { from: 2021, to: 2026.99, en: 'Mercedes-Benz.io', pt: 'Mercedes-Benz.io' },
+  ],
+};
+
+export const chapters = [
+  {
+    en: { h: 'Corporate leadership', w: '2021 to now' },
+    pt: { h: 'Liderança em empresa', w: '2021 até hoje' },
+    items: [
+      { year: 2026, when: { en: '2026', pt: '2026' }, en: ["Wrote the company's internal AI strategy and lead its adoption", "Across corporate functions. Governance, priorities and a few internal tools that took some manual work off people's plates."], pt: ['Escrevi a estratégia interna de IA da empresa e acompanho a sua adoção', 'Nas funções corporativas. Governance, prioridades e algumas ferramentas internas que tiraram trabalho manual às pessoas.'] },
+      { year: 2025, when: { en: '2025 to now', pt: '2025 até hoje' }, en: ['Took over a Data Warehouse programme that had gone off track and got it into production', "Reset governance with the developer team and won back the stakeholders. Rebuilding from scratch was on the table. We didn't need to."], pt: ['Peguei num programa de Data Warehouse que tinha derrapado e levei-o até produção', 'Com a equipa de desenvolvimento, refiz a governance e recuperei a confiança dos stakeholders. Recomeçar do zero chegou a estar em cima da mesa. Não foi preciso.'] },
+      { year: 0, when: { en: 'For the board', pt: 'Para o board' }, en: ['Assessed expansion into Eastern Europe and Latin America', "Market entry risk, regulation and how we'd staff it, written up so the board could make the call."], pt: ['Avaliei a entrada na Europa de Leste e na América Latina', 'Risco de entrada, enquadramento regulatório e como íamos ter pessoas lá, preparado para o board decidir.'] },
+      { year: 2024, when: { en: '2024 to now', pt: '2024 até hoje' }, en: ["Run the staffing pipeline and Global Staffing, the senior leaders' forum for people demand", 'In a time and materials business, the right people in the right place is most of the job. The forum forecasts demand and capacity and solves the hardest cases.'], pt: ['Giro o pipeline de staffing e o Global Staffing, o fórum de líderes seniores para a procura de pessoas', 'Num negócio de time and materials, ter as pessoas certas no sítio certo é quase tudo. O fórum prevê procura e capacidade e resolve os casos mais difíceis.'] },
+      { year: 2023, when: { en: '2023', pt: '2023' }, en: ['Cut annual costs by 55% without breaking the operation', 'Renegotiated partnerships, used the resources we had better, and resized the organisation where it had grown out of shape.'], pt: ['Reduzi os custos anuais em 55% sem partir a operação', 'Renegociei parcerias, aproveitámos melhor os recursos que já tínhamos e ajustámos a organização onde tinha crescido torta.'] },
+      { year: 2021, when: { en: '2021', pt: '2021' }, en: ['Set up the Portugal office and the workforce plan behind it', "Local headcount grew 20% in year one. From the board's approval through hiring, governance and the first year of running it."], pt: ['Montei o escritório em Portugal e o plano de pessoas por trás dele', 'A equipa local cresceu 20% no primeiro ano. Da aprovação do board às contratações, à governance e ao primeiro ano de funcionamento.'] },
+    ],
+  },
+  {
+    en: { h: 'Consulting', w: '2015 to 2021' },
+    pt: { h: 'Consultoria', w: '2015 a 2021' },
+    items: [
+      { year: 2017, when: { en: '2017 to 2021', pt: '2017 a 2021' }, en: ["Part of the founding team of EY's Electricity Sector practice", 'Ran client projects and business development in Portugal, Angola and Mozambique, and lifted project margins by 35% through tighter delivery.'], pt: ['Fiz parte da equipa que fundou a área de Eletricidade da EY', 'Geri projetos e desenvolvimento de negócio em Portugal, Angola e Moçambique, e subi as margens dos projetos em 35% com uma entrega mais apertada.'] },
+      { year: 2020, when: { en: '2020', pt: '2020' }, en: ['Wrote a 10 year technology and innovation roadmap for a major electricity utility', "Presented to the management board and the C-level. It set the utility's long term investment priorities."], pt: ['Escrevi um roadmap de tecnologia e inovação a 10 anos para uma grande elétrica', 'Apresentado à administração e ao C-level. Definiu as prioridades de investimento da empresa a longo prazo.'] },
+      { year: 2018, when: { en: '2018', pt: '2018' }, en: ['Ran the PMO for a large software roll-out at a PSI20 company', "15+ projects at once, alongside the client's IT Senior Director. Mostly cadence, dependencies and escalations."], pt: ['Liderei o PMO de uma grande implementação de software numa empresa do PSI20', 'Mais de 15 projetos em simultâneo, lado a lado com o IT Senior Director do cliente. Sobretudo ritmo, dependências e escalamentos.'] },
+      { year: 2015, when: { en: '2015 to 2017', pt: '2015 a 2017' }, en: ['Rolled out Workday HR across 25+ countries', "Led teams in 8 Asia Pacific countries, based in Lisbon and Singapore. That's where I learned international roll-outs are won in the details."], pt: ['Implementei Workday em mais de 25 países', 'Com equipas em 8 países da Ásia-Pacífico, entre Lisboa e Singapura. Foi aí que aprendi que os roll-outs internacionais se ganham nos detalhes.'] },
+    ],
+  },
+  {
+    en: { h: 'Engineering', w: '2009 to 2014' },
+    pt: { h: 'Engenharia', w: '2009 a 2014' },
+    items: [
+      { year: 2009, when: { en: '2009 to 2014', pt: '2009 a 2014' }, en: ['Integrated Master in Mechanical Engineering', 'Faculty of Engineering, University of Porto.'], pt: ['Mestrado Integrado em Engenharia Mecânica', 'Faculdade de Engenharia da Universidade do Porto.'] },
+    ],
+  },
+];
+
+export const builds = {
+  en: {
+    h1: 'Things I build to understand how they work.',
+    lede: 'Small tools, mostly with AI, built in the evenings. Some I use every day, some are paused.',
+    hint: 'Type or use the arrow keys to explore.',
+    placeholder: 'Search by name, problem or tech',
+    all: 'All',
+    none: 'No builds match. Try "AI" or "tracker".',
+    status: 'Status',
+    tech: 'Built with',
+    areas: 'Areas',
+  },
+  pt: {
+    h1: 'Coisas que construo para perceber como funcionam.',
+    lede: 'Pequenas ferramentas, quase sempre com IA, feitas à noite. Algumas uso todos os dias, outras estão em pausa.',
+    hint: 'Escreve ou usa as setas para explorar.',
+    placeholder: 'Procura por nome, problema ou tecnologia',
+    all: 'Tudo',
+    none: 'Nada encontrado. Experimenta "IA" ou "tracker".',
+    status: 'Estado',
+    tech: 'Feito com',
+    areas: 'Áreas',
+  },
+};
+
+export const statusLabel = {
+  active: { en: 'Active', pt: 'Ativo' },
+  paused: { en: 'Paused', pt: 'Em pausa' },
+  finished: { en: 'Finished', pt: 'Terminado' },
+};
+export const tagLabel = {
+  ai: { en: 'AI', pt: 'IA' },
+  web: { en: 'Web', pt: 'Web' },
+  data: { en: 'Data', pt: 'Dados' },
+  infra: { en: 'Infra', pt: 'Infra' },
+};
+
+// Order matters: first four appear in "Recently built" on the home page.
+export const projects = [
+  { status: 'active', tech: 'Self hosted, Claude', tags: ['ai', 'infra'], en: ['Homelab and personal agent', 'A small server at home running my own assistant and automations.'], pt: ['Homelab e agente pessoal', 'Um pequeno servidor em casa com o meu próprio assistente e automações.'] },
+  { status: 'active', tech: 'Python, HTML', tags: ['ai', 'data'], en: ['Skill Flow', 'Maps AI agent skills across a software lifecycle, refreshed daily.'], pt: ['Skill Flow', 'Mapeia skills de agentes de IA ao longo do ciclo de vida do software, atualizado todos os dias.'] },
+  { status: 'active', tech: 'Supabase, Vercel', tags: ['web', 'data'], en: ['Studio coach', 'Progress tracking for a personal training studio.'], pt: ['Studio coach', 'Acompanhamento de progresso para um estúdio de treino personalizado.'] },
+  { status: 'active', tech: 'Postgres, Vercel', tags: ['web', 'data'], en: ['House search tracker', 'A shared board to compare houses and decide together.'], pt: ['Tracker de procura de casa', 'Um quadro partilhado para comparar casas e decidir em conjunto.'] },
+  { status: 'paused', tech: 'Web app', tags: ['web'], en: ['Meal planner', 'Plans the week of meals and the shopping list for a family.'], pt: ['Planeador de refeições', 'Planeia as refeições da semana e a lista de compras de uma família.'] },
+  { status: 'finished', tech: 'FastAPI, Next.js', tags: ['ai', 'web'], en: ['Geo scanner', 'Checked whether AI answer engines recommend a given brand.'], pt: ['Geo scanner', 'Verificava se os motores de resposta de IA recomendam uma marca.'] },
+];
+
+export const notebook = {
+  en: { h1: 'Notebook', lede: 'What I am learning and reading, one month at a time. Short notes, not essays.' },
+  pt: { h1: 'Caderno', lede: 'O que estou a aprender e a ler, um mês de cada vez. Notas curtas, não ensaios.' },
+};
+
+export const entryType = { learning: { en: 'Learning', pt: 'A aprender' }, reading: { en: 'Reading', pt: 'A ler' } };
+
+export const months = [
+  {
+    en: 'December 2026', pt: 'Dezembro de 2026',
+    entries: [
+      { type: 'reading', en: ['Inspired, by Marty Cagan', 'How the best product companies build products customers love.'], pt: ['Inspired, de Marty Cagan', 'Como as melhores empresas de produto constroem produtos de que os clientes gostam.'] },
+      { type: 'learning', en: ['How strong product teams work', 'Discovery before delivery, the four risks, and outcomes over features.'], pt: ['Como trabalham as boas equipas de produto', 'Discovery antes de delivery, os quatro riscos, e resultados em vez de features.'] },
+    ],
+  },
+];
+
+export const about = {
+  en: {
+    h1: 'Engineer from Porto who ended up in strategy.',
+    body: [
+      'I started at Accenture, rolling out Workday from Lisbon and Singapore. Then four years at EY, where I helped start the Electricity Sector practice and worked with utilities in Portugal, Angola and Mozambique. Since 2021 I have been at Mercedes-Benz.io, as Head of Corporate Strategy & Growth, leading a team of seven across Portugal and Germany and working directly with the CEO.',
+      'The work tends to follow the same pattern. A problem nobody has framed properly, a few busy people who need to decide, and then the slow part of making the decision stick. Most strategy falls apart in that last stretch. It is also the part I enjoy most.',
+      'Outside work I build things. My homelab has been running for eight years and these days it is mostly where I try out new tools. I live in Porto with my family.',
+    ],
+    photo: 'Photo coming soon',
+    cols: [
+      { h: 'How I think', l: ['Useful AI changes a decision, cuts cost or fits an existing workflow.', 'A decision beats a 60 slide deck.', 'The boring details decide whether a rollout lands.'] },
+      { h: 'Education', l: ['Integrated Master, Mechanical Engineering, FEUP', 'Post graduation, Applied Management, NOVA SBE, with distinction', 'Executive Presence and Influence, INSEAD', 'McKinsey Forward Program', 'Claude certifications (Anthropic), Certified SAFe Agilist'] },
+      { h: 'Languages', l: ['Portuguese, native', 'English, full proficiency', 'Spanish, basic'] },
+    ],
+    close: 'Say hello.',
+  },
+  pt: {
+    h1: 'Engenheiro do Porto que acabou na estratégia.',
+    body: [
+      'Comecei na Accenture, a implementar Workday a partir de Lisboa e Singapura. Seguiram-se quatro anos na EY, onde ajudei a lançar a área de Eletricidade e trabalhei com elétricas em Portugal, Angola e Moçambique. Desde 2021 estou na Mercedes-Benz.io, como Head of Corporate Strategy & Growth, a liderar uma equipa de sete pessoas entre Portugal e a Alemanha e a trabalhar diretamente com o CEO.',
+      'O trabalho costuma ter o mesmo formato. Um problema que ninguém enquadrou bem, meia dúzia de pessoas ocupadas que têm de decidir, e depois a parte lenta de fazer a decisão pegar. É aí que a maior parte da estratégia se perde. É também a parte de que mais gosto.',
+      'Fora do trabalho, construo coisas. Tenho um homelab a correr há oito anos e hoje serve sobretudo para experimentar ferramentas novas. Vivo no Porto com a minha família.',
+    ],
+    photo: 'Fotografia em breve',
+    cols: [
+      { h: 'Como penso', l: ['IA útil muda uma decisão, reduz custos ou encaixa num processo que já existe.', 'Uma decisão vale mais do que um deck de 60 slides.', 'São os detalhes aborrecidos que decidem se uma implementação resulta.'] },
+      { h: 'Formação', l: ['Mestrado Integrado em Engenharia Mecânica, FEUP', 'Pós-graduação em Gestão Aplicada, NOVA SBE, com distinção', 'Executive Presence and Influence, INSEAD', 'McKinsey Forward Program', 'Certificações Claude (Anthropic), SAFe Agilist'] },
+      { h: 'Línguas', l: ['Português, nativo', 'Inglês, fluente', 'Espanhol, básico'] },
+    ],
+    close: 'Diz olá.',
+  },
+};

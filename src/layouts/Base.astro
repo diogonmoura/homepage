@@ -1,0 +1,81 @@
+---
+import '../styles/global.css';
+import { routes, ui, meta, LINKEDIN, EMAIL, type Lang, type PageKey } from '../data/site';
+
+interface Props { lang: Lang; page: PageKey; noindex?: boolean }
+const { lang, page, noindex = false } = Astro.props;
+const t = ui[lang];
+const other: Lang = lang === 'en' ? 'pt' : 'en';
+const m = meta[page][lang];
+const site = 'https://diogonmoura.com';
+const canonical = site + routes[page][lang];
+const nav = (['work', 'builds', 'notebook', 'about'] as const);
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  '@id': site + '/#person',
+  name: 'Diogo N. Moura',
+  url: site + '/',
+  jobTitle: 'Head of Corporate Strategy & Growth',
+  worksFor: { '@type': 'Organization', name: 'Mercedes-Benz.io' },
+  alumniOf: [
+    { '@type': 'CollegeOrUniversity', name: 'Faculty of Engineering, University of Porto' },
+    { '@type': 'CollegeOrUniversity', name: 'NOVA School of Business and Economics' },
+    { '@type': 'EducationalOrganization', name: 'INSEAD' },
+  ],
+  knowsLanguage: ['pt', 'en', 'es'],
+  address: { '@type': 'PostalAddress', addressLocality: 'Porto', addressCountry: 'PT' },
+  sameAs: [LINKEDIN, 'https://github.com/diogonmoura'],
+  email: 'mailto:' + EMAIL,
+};
+---
+<!doctype html>
+<html lang={lang === 'en' ? 'en' : 'pt-PT'}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>{m.title}</title>
+  <meta name="description" content={m.description} />
+  {noindex && <meta name="robots" content="noindex, follow" />}
+  <link rel="canonical" href={canonical} />
+  <link rel="alternate" hreflang="en" href={site + routes[page].en} />
+  <link rel="alternate" hreflang="pt" href={site + routes[page].pt} />
+  <link rel="alternate" hreflang="x-default" href={site + routes[page].en} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0e0e10" media="(prefers-color-scheme: dark)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={m.title} />
+  <meta property="og:description" content={m.description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={site + '/og.png'} />
+  <meta property="og:locale" content={lang === 'en' ? 'en_GB' : 'pt_PT'} />
+  <meta name="twitter:card" content="summary_large_image" />
+  {page === 'home' && <script type="application/ld+json" set:html={JSON.stringify(person)} />}
+</head>
+<body>
+  <a class="skip" href="#main">{t.skip}</a>
+  <header class="nav band">
+    <div class="wrap">
+      <a class="home" href={routes.home[lang]}>Diogo N. Moura</a>
+      <nav class="ln" aria-label={lang === 'en' ? 'Main' : 'Principal'}>
+        {nav.map((k) => <a href={routes[k][lang]} aria-current={page === k ? 'page' : undefined}>{t.nav[k]}</a>)}
+        <a class="lang" href={routes[page][other]} hreflang={other} lang={other === 'en' ? 'en' : 'pt-PT'} aria-label={t.otherLangLabel}>{t.otherLang}</a>
+      </nav>
+      <a class="li" href={LINKEDIN} rel="me noopener">{t.linkedin}</a>
+    </div>
+  </header>
+  <main id="main"><slot /></main>
+  <footer class="foot band">
+    <div class="wrap">
+      <span>© {new Date().getFullYear()} Diogo N. Moura · {t.footer.place}</span>
+      <nav aria-label={lang === 'en' ? 'Legal' : 'Legal'}>
+        <a href={routes.legal[lang]}>{t.footer.legal}</a>
+        <a href={routes.privacy[lang]}>{t.footer.privacy}</a>
+        <a href={routes[page][other]} hreflang={other}>{t.otherLang}</a>
+      </nav>
+    </div>
+  </footer>
+  <script>import '../scripts/motion.js';</script>
+</body>
+</html>

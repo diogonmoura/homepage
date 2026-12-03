@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import { EMAIL, type Lang } from '../data/site';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const mail = `mailto:${EMAIL}`;
+---
+<Base lang={lang} page="legal" noindex>
+  <div class="band"><article class="wrap doc">
+  {lang === 'en' ? (
+    <Fragment>
+      <h1>Legal notice</h1>
+      <p>Publisher identification · Last updated 3 December 2026</p>
+      <h2>Publisher</h2>
+      <p>This website is published by <strong>Diogo N. Moura</strong>, Porto, Portugal. Email: <a href={mail}>{EMAIL}</a>.</p>
+      <p>The publisher is solely and personally responsible for the content of this website. No corporate entity, employer or third party is associated with this site or with the views expressed on it.</p>
+      <h2>Editorial responsibility</h2>
+      <p>Diogo N. Moura is responsible for all content published on this website (Article 13 GDPR; Portuguese Law no. 7/2004 of 7 January, on electronic commerce, where applicable).</p>
+      <p>Mentions of past or current employers (including Mercedes-Benz.io, EY and Accenture) are made for biographical purposes. The views expressed on this website are personal and do not represent the official positions of those organisations.</p>
+      <h2>Hosting</h2>
+      <p>This website is served as static files through Cloudflare's content delivery network. No application or database runs on this site.</p>
+      <h2>Intellectual property</h2>
+      <p>All text on this website was written by Diogo N. Moura. Trademarks and trade names mentioned (Mercedes-Benz.io, EY, Accenture, INSEAD, NOVA SBE, McKinsey &amp; Company and others) are the property of their respective owners and are referenced for identification purposes only.</p>
+      <h2>Disputes</h2>
+      <p>Any dispute relating to this website is subject to Portuguese law. The competent courts are those of the publisher's place of residence.</p>
+      <h2>Contact</h2>
+      <p>For any question relating to this notice, write to <a href={mail}>{EMAIL}</a>.</p>
+    </Fragment>
+  ) : (
+    <Fragment>
+      <h1>Aviso legal</h1>
+      <p>Identificação do editor · Última atualização a 3 de dezembro de 2026</p>
+      <h2>Editor</h2>
+      <p>Este sítio é editado por <strong>Diogo N. Moura</strong>, Porto, Portugal. Email: <a href={mail}>{EMAIL}</a>.</p>
+      <p>O editor é único e pessoalmente responsável pelo conteúdo deste sítio. Nenhuma entidade corporativa, empregador ou terceiro está associado a este sítio ou às opiniões nele expressas.</p>
+      <h2>Responsabilidade editorial</h2>
+      <p>Diogo N. Moura é responsável por todo o conteúdo publicado neste sítio (artigo 13.º do RGPD; Lei n.º 7/2004, de 7 de janeiro, sobre comércio eletrónico, quando aplicável).</p>
+      <p>As referências a empregadores anteriores ou atuais (incluindo Mercedes-Benz.io, EY e Accenture) são feitas para fins biográficos. As opiniões expressas neste sítio são pessoais e não representam as posições oficiais dessas organizações.</p>
+      <h2>Alojamento</h2>
+      <p>Este sítio é servido como ficheiros estáticos através da rede de distribuição de conteúdos da Cloudflare. Não corre nenhuma aplicação ou base de dados neste sítio.</p>
+      <h2>Propriedade intelectual</h2>
+      <p>Todo o texto deste sítio foi escrito por Diogo N. Moura. As marcas e nomes comerciais mencionados (Mercedes-Benz.io, EY, Accenture, INSEAD, NOVA SBE, McKinsey &amp; Company, entre outros) são propriedade dos respetivos titulares e são referidos apenas para identificação.</p>
+      <h2>Litígios</h2>
+      <p>Qualquer litígio relativo a este sítio rege-se pela lei portuguesa. São competentes os tribunais do local de residência do editor.</p>
+      <h2>Contacto</h2>
+      <p>Para qualquer questão relativa a este aviso, escreva para <a href={mail}>{EMAIL}</a>.</p>
+    </Fragment>
+  )}
+  </article></div>
+</Base>
