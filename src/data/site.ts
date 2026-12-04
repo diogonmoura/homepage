@@ -184,6 +184,8 @@ export const builds = {
     status: 'Status',
     tech: 'Built with',
     areas: 'Areas',
+    code: 'Code',
+    site: 'Website',
   },
   pt: {
     h1: 'Coisas que construo para perceber como funcionam e automatizar as tarefas aborrecidas.',
@@ -195,6 +197,8 @@ export const builds = {
     status: 'Estado',
     tech: 'Feito com',
     areas: 'Áreas',
+    code: 'Código',
+    site: 'Site',
   },
 };
 
@@ -215,12 +219,16 @@ export const tagLabel = {
 export const projects = [
   { status: 'active', tech: 'Self hosted, Claude', tags: ['ai', 'infra'], en: ['Homelab and personal agent', 'A small server at home running my own assistant and automations.'], pt: ['Homelab e agente pessoal', 'Um pequeno servidor em casa com o meu próprio assistente e automações.'] },
   { status: 'active', tech: 'Python, HTML', tags: ['ai', 'data'], en: ['Skill Flow', 'Maps AI agent skills across a software lifecycle, refreshed daily.'], pt: ['Skill Flow', 'Mapeia skills de agentes de IA ao longo do ciclo de vida do software, atualizado todos os dias.'] },
-  { status: 'active', tech: 'Flutter, REST API', tags: ['mobile', 'data'], en: ['allfi', 'A finance app for couples: personal and shared expenses, bill splitting and monthly reports.'], pt: ['allfi', 'Uma app de finanças para casais: despesas pessoais e partilhadas, divisão de contas e relatórios mensais.'] },
+  { status: 'active', tech: 'Claude Code, Python, Typst', tags: ['ai'], url: 'https://github.com/diogonmoura/jobkit', en: ['jobkit', 'An open source Claude Code plugin for job searching: tailors a CV to each posting, renders it as a PDF and tracks applications.'], pt: ['jobkit', 'Um plugin open source de Claude Code para procurar emprego: adapta o CV a cada anúncio, gera o PDF e acompanha as candidaturas.'] },
+  { status: 'active', tech: 'Flutter, REST API', tags: ['mobile', 'data'], url: 'https://allfi.app', en: ['allfi', 'A finance app for couples: personal and shared expenses, bill splitting and monthly reports.'], pt: ['allfi', 'Uma app de finanças para casais: despesas pessoais e partilhadas, divisão de contas e relatórios mensais.'] },
   { status: 'active', tech: 'Supabase, Vercel', tags: ['web', 'data'], en: ['Studio coach', 'Progress tracking for a personal training studio.'], pt: ['Studio coach', 'Acompanhamento de progresso para um estúdio de treino personalizado.'] },
   { status: 'active', tech: 'Postgres, Vercel', tags: ['web', 'data'], en: ['House search tracker', 'A shared board to compare houses and decide together.'], pt: ['Tracker de procura de casa', 'Um quadro partilhado para comparar casas e decidir em conjunto.'] },
   { status: 'active', tech: 'Neon, Vercel', tags: ['web', 'data'], en: ['Meal planner', 'Plans the week of meals and the shopping list for a family.'], pt: ['Planeador de refeições', 'Planeia as refeições da semana e a lista de compras de uma família.'] },
   { status: 'active', tech: 'Playwright, TypeScript', tags: ['web'], en: ['Grocery agent', 'Turns the shopping list on my phone into a filled supermarket cart, ready for me to review. It never checks out on its own.'], pt: ['Agente de compras', 'Transforma a lista de compras do telemóvel num carrinho de supermercado preenchido, pronto para eu rever. Nunca finaliza a compra sozinho.'] },
+  { status: 'active', tech: 'Claude Code', tags: ['ai'], en: ['Personal OS', 'Captures my recurring work as AI skills, and promotes the ones that prove themselves to agents that run on their own.'], pt: ['Sistema operativo pessoal', 'Guarda o meu trabalho recorrente como skills de IA, e promove as que provam valor a agentes que correm sozinhos.'] },
+  { status: 'finished', tech: 'React', tags: ['ai', 'web'], en: ['Claude mastery console', 'A gamified course I built for myself to learn Claude across Chat, Cowork and Code: modules, checks and small builds.'], pt: ['Claude mastery console', 'Um curso gamificado que fiz para mim, para aprender Claude no Chat, no Cowork e no Code: módulos, testes e pequenas construções.'] },
   { status: 'finished', tech: 'FastAPI, Next.js', tags: ['ai', 'web'], en: ['Geo scanner', 'Checked whether AI answer engines recommend a given brand.'], pt: ['Geo scanner', 'Verificava se os motores de resposta de IA recomendam uma marca.'] },
+  { status: 'finished', tech: 'Flutter, Node.js', tags: ['mobile'], en: ['Oldo', 'A startup app for dog owners: see which dogs are out walking nearby, log walks and keep track of services. The startup has since stopped.'], pt: ['Oldo', 'Uma app de startup para donos de cães: ver que cães andam a passear por perto, registar passeios e acompanhar serviços. A startup entretanto parou.'] },
 ];
 
 export const notebook = {

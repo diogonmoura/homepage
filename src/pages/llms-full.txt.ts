@@ -20,7 +20,7 @@ export const GET: APIRoute = () => {
   o.push('');
 
   o.push(`## Builds (${site}${routes.builds.en})`, '', builds.en.h1, '', builds.en.lede, '');
-  for (const p of projects) o.push(`- ${p.en[0]} (${statusLabel[p.status as keyof typeof statusLabel].en}, built with ${p.tech}): ${p.en[1]}`);
+  for (const p of projects) o.push(`- ${p.en[0]} (${statusLabel[p.status as keyof typeof statusLabel].en}, built with ${p.tech}): ${p.en[1]}${'url' in p && p.url ? ` Link: ${p.url}` : ''}`);
   o.push('');
 
   o.push(`## Notebook (${site}${routes.notebook.en})`, '', notebook.en.lede, '');

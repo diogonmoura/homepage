@@ -44,6 +44,7 @@ const filters = [['all', t.all], ...Object.entries(tagLabel).map(([k, v]) => [k,
                   <dt>{t.status}</dt><dd>{statusLabel[p.status as 'active'][lang]}</dd>
                   <dt>{t.tech}</dt><dd>{p.tech}</dd>
                   <dt>{t.areas}</dt><dd>{p.tags.map((x) => tagLabel[x as 'ai'][lang]).join(', ')}</dd>
+                  {'url' in p && p.url && <><dt>{p.url.includes('github.com') ? t.code : t.site}</dt><dd><a href={p.url} target="_blank" rel="noopener">{p.url.replace('https://', '')}</a></dd></>}
                 </dl>
               </div>
             ))}
