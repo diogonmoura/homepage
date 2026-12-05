@@ -1,10 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
 import Close from '../components/Close.astro';
-import { builds, projects, statusLabel, tagLabel, home, type Lang } from '../data/site';
+import { builds, projects, deepDives, statusLabel, tagLabel, home, type Lang } from '../data/site';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = builds[lang];
+const slug = (n: string) => 'dd-' + n.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+const dives = projects.filter((p) => p.en[0] in deepDives);
 const filters = [['all', t.all], ...Object.entries(tagLabel).map(([k, v]) => [k, v[lang]]), ...Object.entries(statusLabel).filter(([k]) => k !== 'active' && projects.some((p) => p.status === k)).map(([k, v]) => [k, v[lang]])];
 ---
 <Base lang={lang} page="builds">
@@ -46,11 +48,38 @@ const filters = [['all', t.all], ...Object.entries(tagLabel).map(([k, v]) => [k,
                   <dt>{t.areas}</dt><dd>{p.tags.map((x) => tagLabel[x as 'ai'][lang]).join(', ')}</dd>
                   {'url' in p && p.url && <><dt>{p.url.includes('github.com') ? t.code : t.site}</dt><dd><a href={p.url} target="_blank" rel="noopener">{p.url.replace('https://', '')}</a></dd></>}
                 </dl>
+                {p.en[0] in deepDives && <a class="dd-link" href={`#${slug(p.en[0])}`} data-open={slug(p.en[0])}>{t.deep} <span aria-hidden="true">↓</span></a>}
               </div>
             ))}
           </div>
         </div>
       </div>
+    </div>
+  </section>
+  <section class="sec band dives">
+    <div class="wrap">
+      <h2>{t.deepTitle}</h2>
+      {dives.map((p) => {
+        const d = deepDives[p.en[0]];
+        const c = d[lang];
+        return (
+          <details class="dive" id={slug(p.en[0])}>
+            <summary><b>{p[lang][0]}</b><span>{p[lang][1]}</span></summary>
+            <div class="dive-body">
+              <div class="dive-text">
+                <h3>{t.problem}</h3><p>{c.problem}</p>
+                <h3>{t.does}</h3><ul>{c.does.map((x) => <li>{x}</li>)}</ul>
+                <h3>{t.how}</h3><p>{c.how}</p>
+                <h3>{t.learned}</h3><p>{c.learned}</p>
+                {'url' in p && p.url && <p class="dive-url"><a href={p.url} target="_blank" rel="noopener">{p.url.replace('https://', '')}</a></p>}
+              </div>
+              <div class={`dive-shots ${d.images[0].h > d.images[0].w ? 'tall' : 'wide'}`}>
+                {d.images.map((im) => <img src={im.src} width={im.w} height={im.h} alt={im.alt[lang]} loading="lazy" decoding="async" />)}
+              </div>
+            </div>
+          </details>
+        );
+      })}
     </div>
   </section>
   <Close lang={lang} text={home[lang].close} />
@@ -98,6 +127,12 @@ const filters = [['all', t.all], ...Object.entries(tagLabel).map(([k, v]) => [k,
       box.querySelectorAll('[data-f]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
       apply();
     }));
+    box.querySelectorAll<HTMLAnchorElement>('[data-open]').forEach((a) => a.addEventListener('click', () => {
+      const d = document.getElementById(a.dataset.open!) as HTMLDetailsElement | null;
+      if (d) d.open = true;
+    }));
+    const fromHash = () => { const d = location.hash && document.getElementById(location.hash.slice(1)); if (d instanceof HTMLDetailsElement) d.open = true; };
+    fromHash(); window.addEventListener('hashchange', fromHash);
     document.addEventListener('keydown', (e) => {
       if (e.key === '/' && document.activeElement !== q) { e.preventDefault(); q.focus(); }
     });

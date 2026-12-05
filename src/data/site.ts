@@ -186,6 +186,12 @@ export const builds = {
     areas: 'Areas',
     code: 'Code',
     site: 'Website',
+    deep: 'Deep dive',
+    deepTitle: 'Deep dives',
+    problem: 'The problem',
+    does: 'What it does',
+    how: 'How it works',
+    learned: 'What I learned',
   },
   pt: {
     h1: 'Coisas que construo para perceber como funcionam e automatizar as tarefas aborrecidas.',
@@ -198,6 +204,12 @@ export const builds = {
     tech: 'Feito com',
     areas: 'Áreas',
     code: 'Código',
+    deep: 'Em detalhe',
+    deepTitle: 'Em detalhe',
+    problem: 'O problema',
+    does: 'O que faz',
+    how: 'Como funciona',
+    learned: 'O que aprendi',
     site: 'Site',
   },
 };
@@ -220,7 +232,7 @@ export const projects = [
   { status: 'active', tech: 'Self hosted, Claude', tags: ['ai', 'infra'], en: ['Homelab and personal agent', 'A small server at home running my own assistant and automations.'], pt: ['Homelab e agente pessoal', 'Um pequeno servidor em casa com o meu próprio assistente e automações.'] },
   { status: 'active', tech: 'Python, HTML', tags: ['ai', 'data'], en: ['Skill Flow', 'Maps AI agent skills across a software lifecycle, refreshed daily.'], pt: ['Skill Flow', 'Mapeia skills de agentes de IA ao longo do ciclo de vida do software, atualizado todos os dias.'] },
   { status: 'active', tech: 'Claude Code, Python, Typst', tags: ['ai'], url: 'https://github.com/diogonmoura/jobkit', en: ['jobkit', 'An open source Claude Code plugin for job searching: tailors a CV to each posting, renders it as a PDF and tracks applications.'], pt: ['jobkit', 'Um plugin open source de Claude Code para procurar emprego: adapta o CV a cada anúncio, gera o PDF e acompanha as candidaturas.'] },
-  { status: 'active', tech: 'Flutter, REST API', tags: ['mobile', 'data'], url: 'https://allfi.app', en: ['allfi', 'A finance app for couples: personal and shared expenses, bill splitting and monthly reports.'], pt: ['allfi', 'Uma app de finanças para casais: despesas pessoais e partilhadas, divisão de contas e relatórios mensais.'] },
+  { status: 'active', tech: 'Flutter, REST API', tags: ['mobile', 'data'], url: 'https://allfi.app', en: ['allfi', 'A finance app for personal and shared expenses, for couples, home or trips: bill splitting, balances and monthly reports.'], pt: ['allfi', 'Uma app de finanças para despesas pessoais e partilhadas, a dois, em casa ou em viagem: divisão de contas, saldos e relatórios mensais.'] },
   { status: 'active', tech: 'Supabase, Vercel', tags: ['web', 'data'], en: ['Studio coach', 'Progress tracking for a personal training studio.'], pt: ['Studio coach', 'Acompanhamento de progresso para um estúdio de treino personalizado.'] },
   { status: 'active', tech: 'Postgres, Vercel', tags: ['web', 'data'], en: ['House search tracker', 'A shared board to compare houses and decide together.'], pt: ['Tracker de procura de casa', 'Um quadro partilhado para comparar casas e decidir em conjunto.'] },
   { status: 'active', tech: 'Neon, Vercel', tags: ['web', 'data'], en: ['Meal planner', 'Plans the week of meals and the shopping list for a family.'], pt: ['Planeador de refeições', 'Planeia as refeições da semana e a lista de compras de uma família.'] },
@@ -230,6 +242,50 @@ export const projects = [
   { status: 'finished', tech: 'FastAPI, Next.js', tags: ['ai', 'web'], en: ['Geo scanner', 'Checked whether AI answer engines recommend a given brand.'], pt: ['Geo scanner', 'Verificava se os motores de resposta de IA recomendam uma marca.'] },
   { status: 'finished', tech: 'Flutter, Node.js', tags: ['mobile'], en: ['Oldo', 'A startup app for dog owners: see which dogs are out walking nearby, log walks and keep track of services. The startup has since stopped.'], pt: ['Oldo', 'Uma app de startup para donos de cães: ver que cães andam a passear por perto, registar passeios e acompanhar serviços. A startup entretanto parou.'] },
 ];
+
+// Longer write ups, keyed by the project's English name. Images use fictional data.
+export const deepDives: Record<string, {
+  images: { src: string; w: number; h: number; alt: { en: string; pt: string } }[];
+  en: { problem: string; does: string[]; how: string; learned: string };
+  pt: { problem: string; does: string[]; how: string; learned: string };
+}> = {
+  jobkit: {
+    images: [
+      { src: '/builds/jobkit-tracker.webp', w: 1150, h: 900, alt: { en: 'jobkit tracker with applications that need a follow up, response stats and a company watchlist, all with fictional data', pt: 'Tracker do jobkit com candidaturas a precisar de seguimento, estatísticas de resposta e lista de empresas, tudo com dados fictícios' } },
+      { src: '/builds/jobkit-applications.webp', w: 1150, h: 900, alt: { en: 'jobkit applications table with status, last contact and dated events, with fictional data', pt: 'Tabela de candidaturas do jobkit com estado, último contacto e eventos datados, com dados fictícios' } },
+    ],
+    en: {
+      problem: 'A job search means rewriting the CV for every posting and losing track of who replied.',
+      does: ['Tailors the CV to each posting and renders it as a PDF.', 'Checks the CV the way an applicant tracking system reads it.', 'Keeps a plain log of applications and flags the ones that have gone quiet.', 'Watches company job boards for new openings.'],
+      how: 'A Claude Code plugin in Python and Typst. Everything lives in local files you can edit by hand, with a small web UI that only runs on your own machine.',
+      learned: 'For personal tools, a file you can edit by hand beats a database. It makes the tool easy to trust and easy to fix.',
+    },
+    pt: {
+      problem: 'Procurar emprego obriga a reescrever o CV para cada anúncio e a perder o fio a quem respondeu.',
+      does: ['Adapta o CV a cada anúncio e gera o PDF.', 'Verifica o CV como um sistema de recrutamento o lê.', 'Mantém um registo simples das candidaturas e assinala as que ficaram em silêncio.', 'Acompanha as páginas de emprego das empresas à procura de novas vagas.'],
+      how: 'Um plugin de Claude Code em Python e Typst. Tudo vive em ficheiros locais que se editam à mão, com uma pequena interface web que só corre na tua máquina.',
+      learned: 'Em ferramentas pessoais, um ficheiro editável à mão vale mais do que uma base de dados. Torna a ferramenta fácil de confiar e fácil de corrigir.',
+    },
+  },
+  allfi: {
+    images: [
+      { src: '/builds/allfi-groups.webp', w: 535, h: 1120, alt: { en: 'allfi groups screen with a shared home group and its balance', pt: 'Ecrã de grupos da allfi com um grupo de casa partilhado e o respetivo saldo' } },
+      { src: '/builds/allfi-activity.webp', w: 590, h: 975, alt: { en: 'allfi activity screen with expenses by category', pt: 'Ecrã de atividade da allfi com despesas por categoria' } },
+    ],
+    en: {
+      problem: 'Shared expenses, at home, on trips or as a couple, always end in the same question: who owes whom?',
+      does: ['Tracks expenses, income and investments, with statistics by category.', 'Creates groups to share costs, split equally or with custom amounts.', 'Shows the balance between people and settles debts.'],
+      how: 'A Flutter app, with a public site at allfi.app.',
+      learned: 'I started it before AI coding was a thing. An engineer built the app, and I learned Flutter to follow the work closely and discuss it in its own terms.',
+    },
+    pt: {
+      problem: 'Despesas partilhadas, em casa, em viagem ou a dois, acabam sempre na mesma pergunta: quem deve a quem?',
+      does: ['Regista despesas, rendimentos e investimentos, com estatísticas por categoria.', 'Cria grupos para dividir custos, por igual ou com valores à medida.', 'Mostra o saldo entre pessoas e liquida as dívidas.'],
+      how: 'Uma app em Flutter, com site público em allfi.app.',
+      learned: 'Comecei-a antes de programar com IA ser uma coisa. Um engenheiro desenvolveu a app, e eu aprendi Flutter para acompanhar o trabalho de perto e discuti-lo nos seus próprios termos.',
+    },
+  },
+};
 
 export const notebook = {
   en: { h1: 'Notebook', lede: 'What I am learning and reading, when there is something worth writing down. Short notes, not essays.' },

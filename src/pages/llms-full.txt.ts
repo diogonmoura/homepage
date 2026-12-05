@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { home, now, work, roles, builds, projects, statusLabel, notebook, months, entryType, about, LINKEDIN, routes } from '../data/site';
+import { home, now, work, roles, builds, projects, deepDives, statusLabel, notebook, months, entryType, about, LINKEDIN, routes } from '../data/site';
 
 // Full plain text version of the site for language models.
 // Generated from src/data/site.ts at build time, so it never drifts from the pages.
@@ -21,6 +21,9 @@ export const GET: APIRoute = () => {
 
   o.push(`## Builds (${site}${routes.builds.en})`, '', builds.en.h1, '', builds.en.lede, '');
   for (const p of projects) o.push(`- ${p.en[0]} (${statusLabel[p.status as keyof typeof statusLabel].en}, built with ${p.tech}): ${p.en[1]}${'url' in p && p.url ? ` Link: ${p.url}` : ''}`);
+  for (const [name, d] of Object.entries(deepDives)) {
+    o.push('', `### Deep dive: ${name}`, `Problem: ${d.en.problem}`, 'What it does:', ...d.en.does.map((x) => `- ${x}`), `How it works: ${d.en.how}`, `What I learned: ${d.en.learned}`);
+  }
   o.push('');
 
   o.push(`## Notebook (${site}${routes.notebook.en})`, '', notebook.en.lede, '');

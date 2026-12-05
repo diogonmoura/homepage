@@ -138,7 +138,27 @@ input[type='range'] { width: 100%; accent-color: var(--acc); height: 28px; }
 .prev p { color: var(--mut); margin: 0; }
 .prev dl { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 8px 12px; margin: 14px 0 0; font-size: 15px; }
 .prev dt { color: var(--mut); }
-.prev dd { margin: 0; }
+.prev dd { margin: 0; overflow-wrap: anywhere; }
+.dd-link { display: inline-block; margin-top: 16px; font-size: 15px; font-weight: 600; color: var(--acc); text-decoration: none; }
+.dd-link:hover { text-decoration: underline; }
+.dives h2 { margin-bottom: 20px; }
+.dive { border: 1px solid var(--line); border-radius: 14px; background: var(--panel); margin: 0 0 16px; scroll-margin-top: 110px; }
+.dive summary { cursor: pointer; padding: 18px 20px; display: grid; gap: 2px; list-style: none; position: relative; padding-right: 52px; }
+.dive summary::-webkit-details-marker { display: none; }
+.dive summary::after { content: '+'; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); font-size: 22px; color: var(--mut); }
+.dive[open] summary::after { content: '−'; }
+.dive summary b { font-size: 19px; font-weight: 600; }
+.dive summary span { color: var(--mut); }
+.dive-body { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 28px; padding: 4px 20px 24px; border-top: 1px solid var(--line); padding-top: 20px; }
+.dive-text h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--mut); margin: 18px 0 6px; font-weight: 600; }
+.dive-text h3:first-child { margin-top: 0; }
+.dive-text p, .dive-text ul { margin: 0; }
+.dive-text ul { padding-left: 1.1em; }
+.dive-text li { margin: 2px 0; }
+.dive-url { margin-top: 18px !important; }
+.dive-shots { display: grid; gap: 14px; align-content: start; }
+.dive-shots.tall { grid-template-columns: 1fr 1fr; }
+.dive-shots img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; display: block; }
 .noscript-list { display: none; }
 html:not(.js) .noscript-list { display: grid; }
 html:not(.js) .cmd-wrap { display: none; }
@@ -174,6 +194,7 @@ img.photo { display: block; width: 100%; height: auto; padding: 0; object-fit: c
   .doors a + a { border-top: 1px solid var(--line); }
         .month { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .cmd { grid-template-columns: minmax(0, 1fr); }
+  .dive-body { grid-template-columns: minmax(0, 1fr); }
   .cmd ul { border-right: 0; border-bottom: 1px solid var(--line); }
   .row button { grid-template-columns: 7em minmax(0, 1fr) auto; }
   .row .d { padding-left: 18px; }
