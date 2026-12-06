@@ -65,7 +65,7 @@ const filters = [['all', t.all], ...Object.entries(tagLabel).map(([k, v]) => [k,
         return (
           <details class="dive" id={slug(p.en[0])}>
             <summary><b>{p[lang][0]}</b><span>{p[lang][1]}</span></summary>
-            <div class="dive-body">
+            <div class={`dive-body${d.images.length ? '' : ' text-only'}`}>
               <div class="dive-text">
                 <h3>{t.problem}</h3><p>{c.problem}</p>
                 <h3>{t.does}</h3><ul>{c.does.map((x) => <li>{x}</li>)}</ul>
@@ -73,9 +73,9 @@ const filters = [['all', t.all], ...Object.entries(tagLabel).map(([k, v]) => [k,
                 <h3>{t.learned}</h3><p>{c.learned}</p>
                 {'url' in p && p.url && <p class="dive-url"><a href={p.url} target="_blank" rel="noopener">{p.url.replace('https://', '')}</a></p>}
               </div>
-              <div class={`dive-shots ${d.images[0].h > d.images[0].w ? 'tall' : 'wide'}`}>
+              {d.images.length > 0 && <div class={`dive-shots ${d.images[0].h > d.images[0].w ? 'tall' : 'wide'}`}>
                 {d.images.map((im) => <img src={im.src} width={im.w} height={im.h} alt={im.alt[lang]} loading="lazy" decoding="async" />)}
-              </div>
+              </div>}
             </div>
           </details>
         );

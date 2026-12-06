@@ -233,6 +233,7 @@ export const projects = [
   { status: 'active', tech: 'Python, HTML', tags: ['ai', 'data'], en: ['Skill Flow', 'Maps AI agent skills across a software lifecycle, refreshed daily.'], pt: ['Skill Flow', 'Mapeia skills de agentes de IA ao longo do ciclo de vida do software, atualizado todos os dias.'] },
   { status: 'active', tech: 'Claude Code, Python, Typst', tags: ['ai'], url: 'https://github.com/diogonmoura/jobkit', en: ['jobkit', 'An open source Claude Code plugin for job searching: tailors a CV to each posting, renders it as a PDF and tracks applications.'], pt: ['jobkit', 'Um plugin open source de Claude Code para procurar emprego: adapta o CV a cada anúncio, gera o PDF e acompanha as candidaturas.'] },
   { status: 'active', tech: 'Flutter, REST API', tags: ['mobile', 'data'], url: 'https://allfi.app', en: ['allfi', 'A finance app for personal and shared expenses, for couples, home or trips: bill splitting, balances and monthly reports.'], pt: ['allfi', 'Uma app de finanças para despesas pessoais e partilhadas, a dois, em casa ou em viagem: divisão de contas, saldos e relatórios mensais.'] },
+  { status: 'active', tech: 'React, TypeScript', tags: ['data', 'web'], en: ['Staffing planner', 'A forecasting tool that predicts which open roles will be filled late, and what that means for revenue.'], pt: ['Planeador de staffing', 'Uma ferramenta de previsão que antecipa que funções em aberto vão ser preenchidas tarde, e o que isso significa para a receita.'] },
   { status: 'active', tech: 'Supabase, Vercel', tags: ['web', 'data'], en: ['Studio coach', 'Progress tracking for a personal training studio.'], pt: ['Studio coach', 'Acompanhamento de progresso para um estúdio de treino personalizado.'] },
   { status: 'active', tech: 'Postgres, Vercel', tags: ['web', 'data'], en: ['House search tracker', 'A shared board to compare houses and decide together.'], pt: ['Tracker de procura de casa', 'Um quadro partilhado para comparar casas e decidir em conjunto.'] },
   { status: 'active', tech: 'Neon, Vercel', tags: ['web', 'data'], en: ['Meal planner', 'Plans the week of meals and the shopping list for a family.'], pt: ['Planeador de refeições', 'Planeia as refeições da semana e a lista de compras de uma família.'] },
@@ -283,6 +284,31 @@ export const deepDives: Record<string, {
       does: ['Regista despesas, rendimentos e investimentos, com estatísticas por categoria.', 'Cria grupos para dividir custos, por igual ou com valores à medida.', 'Mostra o saldo entre pessoas e liquida as dívidas.'],
       how: 'Uma app em Flutter, com site público em allfi.app.',
       learned: 'Comecei-a antes de programar com IA ser uma coisa. Um engenheiro desenvolveu a app, e eu aprendi Flutter para acompanhar o trabalho de perto e discuti-lo nos seus próprios termos.',
+    },
+  },
+  'Staffing planner': {
+    images: [],
+    en: {
+      problem: 'Open roles lived in tickets, and timing was a gut call. Nobody could tell early which roles would be filled late, or how much planned revenue that put at risk.',
+      does: [
+        'Gives every open role a status (on time, at risk, overdue) with a one line reason.',
+        'Predicts when each role will be filled, from how long similar roles actually took. When the history is too thin, it says so instead of guessing.',
+        'Finds internal people who are free in time, and ranks who could be moved at the lowest cost to the portfolio.',
+        'Counts open roles as planned revenue, so a late hire shows up as revenue that slips.',
+      ],
+      how: 'React and TypeScript, on top of a resource planning tool. All the rules are pure functions covered by tests. Each user connects their own issue tracker, and the imported data stays in their browser.',
+      learned: 'A status with a one line reason earned more trust than a score. Saying "not enough history" beat a confident guess. And staffing decisions get prioritised once they are expressed in revenue, not just dates.',
+    },
+    pt: {
+      problem: 'As funções em aberto viviam em tickets, e o timing era decidido a olho. Ninguém conseguia ver cedo que funções iam ser preenchidas tarde, nem quanta receita planeada ficava em risco.',
+      does: [
+        'Dá a cada função em aberto um estado (a tempo, em risco, atrasada) com uma razão numa linha.',
+        'Prevê quando cada função vai ser preenchida, a partir do tempo que funções semelhantes realmente demoraram. Quando o histórico é curto, diz isso em vez de adivinhar.',
+        'Encontra pessoas internas livres a tempo, e prioriza quem poderia ser movido com menor custo para o portefólio.',
+        'Conta as funções em aberto como receita planeada, por isso uma contratação tardia aparece como receita que derrapa.',
+      ],
+      how: 'React e TypeScript, sobre uma ferramenta de planeamento de recursos. Todas as regras são funções puras cobertas por testes. Cada utilizador liga o seu próprio issue tracker, e os dados importados ficam no browser.',
+      learned: 'Um estado com uma razão numa linha ganhou mais confiança do que uma pontuação. Dizer "não há histórico suficiente" foi melhor do que um palpite confiante. E as decisões de staffing passam a ser prioridade quando são expressas em receita, não só em datas.',
     },
   },
 };
