@@ -18,7 +18,7 @@
 
 ## Builds
 
-Homelab and personal agent, Skill Flow (map of AI agent skills across a software lifecycle), jobkit (an open source Claude Code plugin for job searching, https://github.com/diogonmoura/jobkit), allfi (a Flutter app for personal and shared expenses, for couples, home or trips, https://allfi.app), a staffing planner that predicts which open roles will be filled late and what that means for revenue, a studio coaching tracker, a house search tracker, a meal planner, a grocery agent that fills a supermarket cart from a shopping list, a personal OS that turns recurring work into AI skills and agents, a gamified Claude course built for himself, a geo scanner that checked whether AI answer engines recommend a brand (finished), and Oldo, an app for dog owners from a startup that has since stopped.
+Homelab and personal agent, Skill Flow (map of AI agent skills across a software lifecycle), jobkit (an open source Claude Code plugin for job searching, https://github.com/diogonmoura/jobkit), allfi (a Flutter app for personal and shared expenses, for couples, home or trips, https://allfi.app), a staffing planner that predicts which open roles will be filled late and what that means for revenue, a studio coaching tracker, a house search tracker, a meal planner, a grocery agent that fills a supermarket cart from a shopping list, a personal OS that turns recurring work into AI skills and agents (public version at https://github.com/diogonmoura/PublicOS), a gamified Claude course built for himself, a geo scanner that checked whether AI answer engines recommend a brand (finished), and Oldo, an app for dog owners from a startup that has since stopped.
 
 ## Background
 

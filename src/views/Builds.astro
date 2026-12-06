@@ -1,70 +1,32 @@
 ---
 import Base from '../layouts/Base.astro';
 import Close from '../components/Close.astro';
-import { builds, projects, deepDives, statusLabel, tagLabel, home, type Lang } from '../data/site';
+import { builds, projects, deepDives, featured, statusLabel, home, GITHUB, type Lang } from '../data/site';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = builds[lang];
 const slug = (n: string) => 'dd-' + n.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-const dives = projects.filter((p) => p.en[0] in deepDives);
-const filters = [['all', t.all], ...Object.entries(tagLabel).map(([k, v]) => [k, v[lang]]), ...Object.entries(statusLabel).filter(([k]) => k !== 'active' && projects.some((p) => p.status === k)).map(([k, v]) => [k, v[lang]])];
+const picks = featured.map((n) => projects.find((p) => p.en[0] === n)!);
+const rest = projects.filter((p) => !featured.includes(p.en[0]));
 ---
 <Base lang={lang} page="builds">
   <section class="hero band">
-    <div class="wrap">
+    <div class="wrap one">
       <div>
         <h1>{t.h1}</h1>
         <p class="lede">{t.lede}</p>
-        <p class="meta">{t.hint}</p>
-      </div>
-      <div class="obj" id="cmdbox">
-        <div class="cmd-in">
-          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".5"/><path d="M11 11l3 3" stroke="currentColor" stroke-width="1.5" opacity=".5"/></svg>
-          <input id="q" type="search" aria-label={t.placeholder} placeholder={t.placeholder} autocomplete="off" aria-controls="res" />
-          <kbd>/</kbd>
-        </div>
-        <div class="chips" role="group">
-          {filters.map(([k, v], i) => <button type="button" data-f={k} aria-pressed={i === 0 ? 'true' : 'false'}>{v}</button>)}
-        </div>
-        <div class="cmd">
-          <ul id="res" role="listbox" aria-label={home[lang].recent}>
-            {projects.map((p, i) => (
-              <li role="option" id={`b-${i}`} data-i={i} aria-selected={i === 0 ? 'true' : 'false'}
-                  data-search={(p[lang].join(' ') + ' ' + p.tech + ' ' + p.tags.map((x) => tagLabel[x as 'ai'][lang]).join(' ')).toLowerCase()}
-                  data-tags={[...p.tags, p.status].join(' ')}>
-                {p[lang][0]}<small>{statusLabel[p.status as 'active'][lang]}</small>
-              </li>
-            ))}
-            <li class="none" id="none" hidden>{t.none}</li>
-          </ul>
-          <div>
-            {projects.map((p, i) => (
-              <div class="prev" data-p={i} hidden={i !== 0}>
-                <h3>{p[lang][0]}</h3>
-                <p>{p[lang][1]}</p>
-                <dl>
-                  <dt>{t.status}</dt><dd>{statusLabel[p.status as 'active'][lang]}</dd>
-                  <dt>{t.tech}</dt><dd>{p.tech}</dd>
-                  <dt>{t.areas}</dt><dd>{p.tags.map((x) => tagLabel[x as 'ai'][lang]).join(', ')}</dd>
-                  {'url' in p && p.url && <><dt>{p.url.includes('github.com') ? t.code : t.site}</dt><dd><a href={p.url} target="_blank" rel="noopener">{p.url.replace('https://', '')}</a></dd></>}
-                </dl>
-                {p.en[0] in deepDives && <a class="dd-link" href={`#${slug(p.en[0])}`} data-open={slug(p.en[0])}>{t.deep} <span aria-hidden="true">↓</span></a>}
-              </div>
-            ))}
-          </div>
-        </div>
       </div>
     </div>
   </section>
   <section class="sec band dives">
     <div class="wrap">
-      <h2>{t.deepTitle}</h2>
-      {dives.map((p) => {
+      <h2>{t.featured}</h2>
+      {picks.map((p) => {
         const d = deepDives[p.en[0]];
         const c = d[lang];
         return (
           <details class="dive" id={slug(p.en[0])}>
-            <summary><b>{p[lang][0]}</b><span>{p[lang][1]}</span></summary>
+            <summary><b>{p[lang][0]}</b><span>{p[lang][1]}</span><small>{p.tech}</small></summary>
             <div class={`dive-body${d.images.length ? '' : ' text-only'}`}>
               <div class="dive-text">
                 <h3>{t.problem}</h3><p>{c.problem}</p>
@@ -80,61 +42,24 @@ const filters = [['all', t.all], ...Object.entries(tagLabel).map(([k, v]) => [k,
           </details>
         );
       })}
+      <details class="others">
+        <summary>{t.others} <span>({rest.length})</span></summary>
+        <ul>
+          {rest.map((p) => (
+            <li>
+              <b>{'url' in p && p.url ? <a href={p.url} target="_blank" rel="noopener">{p[lang][0]}</a> : p[lang][0]}</b>
+              <small>{statusLabel[p.status as 'active'][lang]} · {p.tech}</small>
+              <p>{p[lang][1]}</p>
+            </li>
+          ))}
+        </ul>
+      </details>
+      <p class="more"><a href={GITHUB} target="_blank" rel="noopener">{t.more} →</a></p>
     </div>
   </section>
   <Close lang={lang} text={home[lang].close} />
 </Base>
 <script>
-  const box = document.getElementById('cmdbox');
-  if (box) {
-    const q = box.querySelector('#q') as HTMLInputElement;
-    const items = [...box.querySelectorAll<HTMLLIElement>('li[data-i]')];
-    const prevs = [...box.querySelectorAll<HTMLElement>('[data-p]')];
-    const none = box.querySelector('#none') as HTMLElement;
-    let filter = 'all';
-    let sel = 0;
-    const visible = () => items.filter((li) => !li.hidden);
-    const select = (i: number) => {
-      sel = i;
-      items.forEach((li) => li.setAttribute('aria-selected', String(+li.dataset.i! === i)));
-      prevs.forEach((p) => (p.hidden = +p.dataset.p! !== i));
-      q.setAttribute('aria-activedescendant', `b-${i}`);
-    };
-    const apply = () => {
-      const term = q.value.trim().toLowerCase();
-      items.forEach((li) => {
-        li.hidden = !((filter === 'all' || li.dataset.tags!.split(' ').includes(filter)) && (!term || li.dataset.search!.includes(term)));
-      });
-      const v = visible();
-      none.hidden = v.length > 0;
-      if (!v.length) prevs.forEach((p) => (p.hidden = true));
-      else if (!v.some((li) => +li.dataset.i! === sel)) select(+v[0].dataset.i!);
-      else select(sel);
-    };
-    q.addEventListener('input', apply);
-    q.addEventListener('keydown', (e) => {
-      const v = visible().map((li) => +li.dataset.i!);
-      const pos = v.indexOf(sel);
-      if (e.key === 'ArrowDown' && v.length) { select(v[Math.min(pos + 1, v.length - 1)]); e.preventDefault(); }
-      if (e.key === 'ArrowUp' && v.length) { select(v[Math.max(pos - 1, 0)]); e.preventDefault(); }
-    });
-    items.forEach((li) => {
-      li.addEventListener('mouseenter', () => select(+li.dataset.i!));
-      li.addEventListener('click', () => select(+li.dataset.i!));
-    });
-    box.querySelectorAll<HTMLButtonElement>('[data-f]').forEach((b) => b.addEventListener('click', () => {
-      filter = b.dataset.f!;
-      box.querySelectorAll('[data-f]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-      apply();
-    }));
-    box.querySelectorAll<HTMLAnchorElement>('[data-open]').forEach((a) => a.addEventListener('click', () => {
-      const d = document.getElementById(a.dataset.open!) as HTMLDetailsElement | null;
-      if (d) d.open = true;
-    }));
-    const fromHash = () => { const d = location.hash && document.getElementById(location.hash.slice(1)); if (d instanceof HTMLDetailsElement) d.open = true; };
-    fromHash(); window.addEventListener('hashchange', fromHash);
-    document.addEventListener('keydown', (e) => {
-      if (e.key === '/' && document.activeElement !== q) { e.preventDefault(); q.focus(); }
-    });
-  }
+  const fromHash = () => { const d = location.hash && document.getElementById(location.hash.slice(1)); if (d instanceof HTMLDetailsElement) d.open = true; };
+  fromHash(); window.addEventListener('hashchange', fromHash);
 </script>

@@ -176,7 +176,7 @@ export const roles = [
 export const builds = {
   en: {
     h1: 'Things I build to understand how they work, and to automate the boring tasks.',
-    lede: 'Small tools, these days mostly with AI, built in the evenings. Most I use every day. A few are finished.',
+    lede: 'Small tools, these days mostly with AI, built in the evenings. Three of them up close.',
     hint: 'Type or use the arrow keys to explore.',
     placeholder: 'Search by name, problem or tech',
     all: 'All',
@@ -192,10 +192,13 @@ export const builds = {
     does: 'What it does',
     how: 'How it works',
     learned: 'What I learned',
+    featured: 'Featured',
+    more: 'Check my GitHub for more',
+    others: 'Other smaller things I built along the way',
   },
   pt: {
     h1: 'Coisas que construo para perceber como funcionam e automatizar as tarefas aborrecidas.',
-    lede: 'Pequenas ferramentas, (agora) quase sempre com IA, feitas à noite. A maioria uso todos os dias. Algumas já terminaram.',
+    lede: 'Pequenas ferramentas, (agora) quase sempre com IA, feitas à noite. Três delas em detalhe.',
     hint: 'Escreve ou usa as setas para explorar.',
     placeholder: 'Procura por nome, problema ou tecnologia',
     all: 'Tudo',
@@ -211,6 +214,9 @@ export const builds = {
     how: 'Como funciona',
     learned: 'O que aprendi',
     site: 'Site',
+    featured: 'Em destaque',
+    more: 'Vê mais no meu GitHub',
+    others: 'Outras coisas mais pequenas que fui fazendo',
   },
 };
 
@@ -227,7 +233,7 @@ export const tagLabel = {
   mobile: { en: 'Mobile', pt: 'Mobile' },
 };
 
-// Order matters: first four appear in "Recently built" on the home page.
+// Order matters: first four appear in "Recently built" on the home page. Featured ones are picked below.
 export const projects = [
   { status: 'active', tech: 'Self hosted, Claude', tags: ['ai', 'infra'], en: ['Homelab and personal agent', 'A small server at home running my own assistant and automations.'], pt: ['Homelab e agente pessoal', 'Um pequeno servidor em casa com o meu próprio assistente e automações.'] },
   { status: 'active', tech: 'Python, HTML', tags: ['ai', 'data'], en: ['Skill Flow', 'Maps AI agent skills across a software lifecycle, refreshed daily.'], pt: ['Skill Flow', 'Mapeia skills de agentes de IA ao longo do ciclo de vida do software, atualizado todos os dias.'] },
@@ -238,11 +244,15 @@ export const projects = [
   { status: 'active', tech: 'Postgres, Vercel', tags: ['web', 'data'], en: ['House search tracker', 'A shared board to compare houses and decide together.'], pt: ['Tracker de procura de casa', 'Um quadro partilhado para comparar casas e decidir em conjunto.'] },
   { status: 'active', tech: 'Neon, Vercel', tags: ['web', 'data'], en: ['Meal planner', 'Plans the week of meals and the shopping list for a family.'], pt: ['Planeador de refeições', 'Planeia as refeições da semana e a lista de compras de uma família.'] },
   { status: 'active', tech: 'Playwright, TypeScript', tags: ['web'], en: ['Grocery agent', 'Turns the shopping list on my phone into a filled supermarket cart, ready for me to review. It never checks out on its own.'], pt: ['Agente de compras', 'Transforma a lista de compras do telemóvel num carrinho de supermercado preenchido, pronto para eu rever. Nunca finaliza a compra sozinho.'] },
-  { status: 'active', tech: 'Claude Code', tags: ['ai'], en: ['Personal OS', 'Captures my recurring work as AI skills, and promotes the ones that prove themselves to agents that run on their own.'], pt: ['Sistema operativo pessoal', 'Guarda o meu trabalho recorrente como skills de IA, e promove as que provam valor a agentes que correm sozinhos.'] },
+  { status: 'active', tech: 'Claude Code', tags: ['ai'], url: 'https://github.com/diogonmoura/PublicOS', en: ['Personal OS', 'Captures my recurring work as AI skills, and promotes the ones that prove themselves to agents that run on their own.'], pt: ['Sistema operativo pessoal', 'Guarda o meu trabalho recorrente como skills de IA, e promove as que provam valor a agentes que correm sozinhos.'] },
   { status: 'finished', tech: 'React', tags: ['ai', 'web'], en: ['Claude mastery console', 'A gamified course I built for myself to learn Claude across Chat, Cowork and Code: modules, checks and small builds.'], pt: ['Claude mastery console', 'Um curso gamificado que fiz para mim, para aprender Claude no Chat, no Cowork e no Code: módulos, testes e pequenas construções.'] },
   { status: 'finished', tech: 'FastAPI, Next.js', tags: ['ai', 'web'], en: ['Geo scanner', 'Checked whether AI answer engines recommend a given brand.'], pt: ['Geo scanner', 'Verificava se os motores de resposta de IA recomendam uma marca.'] },
   { status: 'finished', tech: 'Flutter, Node.js', tags: ['mobile'], en: ['Oldo', 'A startup app for dog owners: see which dogs are out walking nearby, log walks and keep track of services. The startup has since stopped.'], pt: ['Oldo', 'Uma app de startup para donos de cães: ver que cães andam a passear por perto, registar passeios e acompanhar serviços. A startup entretanto parou.'] },
 ];
+
+// Shown on the Builds page and the home page, in this order.
+export const featured = ['Staffing planner', 'allfi', 'jobkit'];
+export const GITHUB = 'https://github.com/diogonmoura';
 
 // Longer write ups, keyed by the project's English name. Images use fictional data.
 export const deepDives: Record<string, {
