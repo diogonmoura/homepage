@@ -167,10 +167,10 @@ export const lanes = {
 
 // Where I have worked, newest first. Kept short on purpose.
 export const roles = [
-  { from: 2021, to: 2026, org: 'Mercedes-Benz.io', when: { en: '2021 to now', pt: '2021 até hoje' }, en: 'Head of Corporate Strategy & Growth. Strategy, AI adoption and operations.', pt: 'Head of Corporate Strategy & Growth. Estratégia, adoção de IA e operações.' },
-  { from: 2017, to: 2021, org: 'EY', when: { en: '2017 to 2021', pt: '2017 a 2021' }, en: 'Consulting in the energy sector, in Portugal, Angola and Mozambique.', pt: 'Consultoria no setor da energia, em Portugal, Angola e Moçambique.' },
-  { from: 2015, to: 2017, org: 'Accenture', when: { en: '2015 to 2017', pt: '2015 a 2017' }, en: 'Consulting on HR technology projects, in Lisbon and Singapore.', pt: 'Consultoria em projetos de tecnologia de RH, em Lisboa e Singapura.' },
-  { from: 2014, to: 2015, org: 'Sistavac', when: { en: '2014 to 2015', pt: '2014 a 2015' }, en: 'Building automation engineer.', pt: 'Engenheiro de automação de edifícios.' },
+  { from: 2021, to: 2026, org: 'Mercedes-Benz.io', when: { en: '2021 to now', pt: '2021 até hoje' }, role: { en: 'Head of Corporate Strategy and Growth', pt: 'Head of Corporate Strategy and Growth' }, en: 'Strategy, AI adoption and operations.', pt: 'Estratégia, adoção de IA e operações.' },
+  { from: 2017, to: 2021, org: 'EY', when: { en: '2017 to 2021', pt: '2017 a 2021' }, role: { en: 'Senior Consultant', pt: 'Senior Consultant' }, en: 'Consulting in the energy sector, in Portugal, Angola and Mozambique.', pt: 'Consultoria no setor da energia, em Portugal, Angola e Moçambique.' },
+  { from: 2015, to: 2017, org: 'Accenture', when: { en: '2015 to 2017', pt: '2015 a 2017' }, role: { en: 'Consultant', pt: 'Consultant' }, en: 'Consulting on HR technology projects, in Lisbon and Singapore.', pt: 'Consultoria em projetos de tecnologia de RH, em Lisboa e Singapura.' },
+  { from: 2014, to: 2015, org: 'Sistavac', when: { en: '2014 to 2015', pt: '2014 a 2015' }, role: { en: 'Building automation engineer', pt: 'Engenheiro de automação de edifícios' }, en: '', pt: '' },
 ];
 
 export const builds = {

@@ -93,6 +93,7 @@ kbd { font: 12px var(--mono); border: 1px solid var(--line); border-radius: 5px;
 .it span { color: var(--mut); font-size: 14px; white-space: nowrap; }
 .it p { grid-column: 1 / -1; margin: 0; color: var(--mut); font-size: 15px; }
 .list.roles { grid-template-columns: minmax(0, 1fr); max-width: 760px; }
+.it p.role { color: var(--ink); font-size: 15px; margin-top: 2px; }
 .close { padding-block: clamp(44px, 7vw, 84px); border-top: 1px solid var(--line); }
 .close .wrap { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
 .close h2 { font-size: clamp(24px, 3vw, 34px); margin: 0; }

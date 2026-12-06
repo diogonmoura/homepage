@@ -16,7 +16,7 @@ export const GET: APIRoute = () => {
   o.push('');
 
   o.push(`## Work (${site}${routes.work.en})`, '', w.h1, '', w.lede, '');
-  for (const r of roles) o.push(`- ${r.org} (${r.when.en}): ${r.en}`);
+  for (const r of roles) o.push(`- ${r.org} (${r.when.en}): ${r.role.en}.${r.en ? ' ' + r.en : ''}`);
   o.push('');
 
   o.push(`## Builds (${site}${routes.builds.en})`, '', builds.en.h1, '', builds.en.lede, '');

@@ -7,7 +7,7 @@ const { lang } = Astro.props;
 const t = work[lang];
 const outcomes: Record<number, string> = {};
 // Card text for each year: the most recent role that covers it.
-for (let y = 2009; y <= 2026; y++) { const r = roles.find((x) => x.from <= y && y <= x.to); if (r) outcomes[y] = r[lang]; }
+for (let y = 2009; y <= 2026; y++) { const r = roles.find((x) => x.from <= y && y <= x.to); if (r) outcomes[y] = r[lang] || r.role[lang]; }
 const data = {
   lanes: [
     { n: t.lanes.edu, s: lanes.edu.map((x) => [x.from, x.to, x[lang]]) },
@@ -40,7 +40,7 @@ const data = {
       <h2>{t.rolesTitle}</h2>
       <div class="list roles">
         {roles.map((r, i) => (
-          <div class="it" data-animate data-animate-delay={String(i * 60)}><b>{r.org}</b><span>{r.when[lang]}</span><p>{r[lang]}</p></div>
+          <div class="it" data-animate data-animate-delay={String(i * 60)}><b>{r.org}</b><span>{r.when[lang]}</span><p class="role">{r.role[lang]}</p>{r[lang] && <p>{r[lang]}</p>}</div>
         ))}
       </div>
     </div>
