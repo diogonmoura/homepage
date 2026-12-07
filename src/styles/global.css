@@ -150,7 +150,6 @@ input[type='range'] { width: 100%; accent-color: var(--acc); height: 28px; }
 .dive[open] summary::after { content: '−'; }
 .dive summary b { font-size: 19px; font-weight: 600; }
 .dive summary span { color: var(--mut); }
-.dive summary small { color: var(--mut); font-size: 13px; margin-top: 4px; }
 .dives .more { margin: 24px 0 0; font-weight: 600; }
 .others { margin: 32px 0 0; border-top: 1px solid var(--line); }
 .others summary { cursor: pointer; padding: 18px 0; font-weight: 600; font-size: 17px; list-style: none; position: relative; padding-right: 32px; }

@@ -26,7 +26,7 @@ const rest = projects.filter((p) => !featured.includes(p.en[0]));
         const c = d[lang];
         return (
           <details class="dive" id={slug(p.en[0])}>
-            <summary><b>{p[lang][0]}</b><span>{p[lang][1]}</span><small>{p.tech}</small></summary>
+            <summary><b>{p[lang][0]}</b><span>{p[lang][1]}</span></summary>
             <div class={`dive-body${d.images.length ? '' : ' text-only'}`}>
               <div class="dive-text">
                 <h3>{t.problem}</h3><p>{c.problem}</p>
@@ -48,7 +48,7 @@ const rest = projects.filter((p) => !featured.includes(p.en[0]));
           {rest.map((p) => (
             <li>
               <b>{'url' in p && p.url ? <a href={p.url} target="_blank" rel="noopener">{p[lang][0]}</a> : p[lang][0]}</b>
-              <small>{statusLabel[p.status as 'active'][lang]} · {p.tech}</small>
+              <small>{statusLabel[p.status as 'active'][lang]}</small>
               <p>{p[lang][1]}</p>
             </li>
           ))}
